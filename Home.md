@@ -7,3 +7,4 @@ Use -dx11 option to disable the nextgen renderer in the game.
 ## References
 
 * Supraworld secrets board: https://miro.com/app/board/uXjVIr8BgsA=/
+* 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
