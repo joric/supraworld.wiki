@@ -5,8 +5,8 @@ Welcome to the supraworld wiki!
 
 Use -dx11 option to disable the nextgen renderer in the game. Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
 
-The map is in `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`.
-
+* The map is in `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`
+* The tiles are in `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.hdr`
 * The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
 * The High achievement (fan launching to the ceiling lamp) was broken (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190))
 
