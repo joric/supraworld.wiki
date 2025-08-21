@@ -3,7 +3,7 @@ Welcome to the supraworld wiki!
 * Live map: https://joric.github.io/supraworld/
 * Maps wiki: https://github.com/joric/maps/wiki/
 
-Use -dx11 option to disable the "nextgen" renderer.
+Use `-dx11` option to disable the "nextgen" renderer.
 Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
 
 ## Video
