@@ -3,7 +3,12 @@ Welcome to the supraworld wiki!
 * Live map: https://joric.github.io/supraworld/
 * Maps wiki: https://github.com/joric/maps/wiki/
 
-Use -dx11 option to disable the nextgen renderer in the game. Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
+Use -dx11 option to disable the "nextgen" renderer.
+Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
+
+## Video
+
+[![video Joric's Supraworld Interactive Map](https://img.youtube.com/vi/KjD_c3eYLfo/hqdefault.jpg)](https://youtu.be/KjD_c3eYLfo)
 
 ## Misc
 
@@ -16,10 +21,6 @@ Use -dx11 option to disable the nextgen renderer in the game. Use [UUU](https://
 
 * Supraworld uses DynamicSave system https://forums.unrealengine.com/t/explority-global-save-system/2649374
 * UE4/UE5 reader can't decode the data, related issue: https://github.com/trumank/uesave-rs/issues/80
-
-## Video
-
-[![video Joric's Supraworld Interactive Map](https://img.youtube.com/vi/KjD_c3eYLfo/hqdefault.jpg)](https://youtu.be/KjD_c3eYLfo)
 
 ## References
 
