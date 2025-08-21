@@ -23,6 +23,7 @@ Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
 * UE4/UE5 reader can't decode the data, related issue: https://github.com/trumank/uesave-rs/issues/80
 * Dynamic Save System costs $119.99: https://www.fab.com/listings/0c265f12-70a6-441d-8f7c-fb8ff2cb39e4
 * Save and Load Your Game's Levels, Pickups and Equipment Unreal Engine 5: https://youtu.be/L-sMy9qApVY
+* FModel may have some code to parse it: [CUE4Parse/GameTypes/OtherGames/Objects/Vindictus.cs](https://github.com/FabianFG/CUE4Parse/blob/3f3a5a93a87282e04b36edd374fc46686e376de5/CUE4Parse/GameTypes/OtherGames/Objects/Vindictus.cs#L9)
 
 ## References
 
