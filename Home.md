@@ -25,6 +25,7 @@ Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
 * Hyper Global Save System v3 costs $149.99 https://www.fab.com/listings/08e40e79-11e8-4a40-9fc1-93bc8f6a9d3e
 * Save and Load Your Game's Levels, Pickups and Equipment Unreal Engine 5: https://youtu.be/L-sMy9qApVY
 * FModel may have some code to parse it: [CUE4Parse/GameTypes/OtherGames/Objects/Vindictus.cs](https://github.com/FabianFG/CUE4Parse/blob/3f3a5a93a87282e04b36edd374fc46686e376de5/CUE4Parse/GameTypes/OtherGames/Objects/Vindictus.cs#L9)
+* There is a json copy of the save in the save folder: '%LocalAppData%\Supraworld\Saved\SaveGames\Supraworld\1\SaveGame.json'
 
 ## References
 
