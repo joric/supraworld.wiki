@@ -20,7 +20,7 @@ Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
 ## Save
 
 * UE4/UE5 reader can't decode the data, related issue: https://github.com/trumank/uesave-rs/issues/80
-* Supraworld uses DynamicSave system akin to:[Explority Global Save System](https://www.fab.com/listings/0c265f12-70a6-441d-8f7c-fb8ff2cb39e4) ($119.99) and [Hyper Global Save System v3](https://www.fab.com/listings/08e40e79-11e8-4a40-9fc1-93bc8f6a9d3e) ($149.99)
+* It uses DynamicSave system akin to [Explority Global Save System](https://www.fab.com/listings/0c265f12-70a6-441d-8f7c-fb8ff2cb39e4) ($119.99) and [Hyper Global Save System v3](https://www.fab.com/listings/08e40e79-11e8-4a40-9fc1-93bc8f6a9d3e) ($149.99)
 * FModel may have some code to parse it: [CUE4Parse/GameTypes/OtherGames/Objects/Vindictus.cs](https://github.com/FabianFG/CUE4Parse/blob/3f3a5a93a87282e04b36edd374fc46686e376de5/CUE4Parse/GameTypes/OtherGames/Objects/Vindictus.cs#L9)
 * There is a json copy in the save folder: `%LocalAppData%\Supraworld\Saved\SaveGames\Supraworld\1\SaveGame.json`
 
