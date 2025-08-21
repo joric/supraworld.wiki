@@ -15,7 +15,7 @@ Use -dx11 option to disable the nextgen renderer in the game. Use [UUU](https://
 ## DynamicSave
 
 * Supraworld uses DynamicSave system https://forums.unrealengine.com/t/explority-global-save-system/2649374
-* Related issue: https://github.com/trumank/uesave-rs/issues/80
+* UE4/UE5 reader can't decode the data, related issue: https://github.com/trumank/uesave-rs/issues/80
 
 ## Video
 
