@@ -12,7 +12,7 @@ Use -dx11 option to disable the nextgen renderer in the game. Use [UUU](https://
 * The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
 * The High achievement (fan launching to the ceiling lamp) was broken (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190))
 
-## DynamicSave
+## Save
 
 * Supraworld uses DynamicSave system https://forums.unrealengine.com/t/explority-global-save-system/2649374
 * UE4/UE5 reader can't decode the data, related issue: https://github.com/trumank/uesave-rs/issues/80
