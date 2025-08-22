@@ -4,7 +4,7 @@ I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/
 
 Put it next to the `Supraworld-Win64-Shipping.exe`.
 
-Sadly `ghost` and `fly` don't work. This UE4SS mod binds key R to remove early access wall and C to toggle noclip mode.
+Sadly `ghost` and other built-ins don't work. This UE4SS mod binds key R to remove early access wall and C to toggle noclip mode.
 
 Add mod folder `ue4ss/Mods/Supraworld/Scirpts/`, enable `Supraworld` mod in configs.
 
