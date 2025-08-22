@@ -1,10 +1,12 @@
-Download UE4SS here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
+Download UE4SS here: https://github.com/UE4SS-RE/RE-UE4SS/releases/ 
 
 I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip), it has a separate console, you just press `Restart All Mods` after editing the file.
 
+Put it next to the `Supraworld-Win64-Shipping.exe`.
+
 This UE4SS script binds key R to remove blocking volumes and C to toggle propelling and noclip mode.
 
-Put it next to the `Supraworld-Win64-Shipping.exe`. Add mod `ue4ss/Mods/Supraworld/Scirpts/main.lua`, enable it in configs.
+Add mod `ue4ss/Mods/Supraworld/Scirpts/main.lua`, enable it in configs.
 
 ```lua
 -- The class name of the blocking volumes you want to remove.
