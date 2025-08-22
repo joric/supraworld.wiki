@@ -4,7 +4,7 @@ I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/
 
 Put it next to the `Supraworld-Win64-Shipping.exe`.
 
-This UE4SS script binds key R to remove blocking volumes and C to toggle propelling and noclip mode.
+This UE4SS script binds key R to remove early access wall and C to toggle propelling and noclip mode.
 
 Add mod `ue4ss/Mods/Supraworld/Scirpts/main.lua`, enable it in configs.
 
