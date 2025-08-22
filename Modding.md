@@ -106,3 +106,11 @@ RegisterKeyBind(Key.C, togglePhase)
 
 print("[PhaseMod] Press C to phase forward, press C again to re-enable collision.")
 ```
+
+<details>
+
+<summary>This is how sandbox looks without blocking volumes (it's playable but there's not much to do there)</summary>
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45ffd39a-919c-4726-950d-ea77c552a513" />
+
+</details>
