@@ -6,7 +6,7 @@ Put it next to the `Supraworld-Win64-Shipping.exe`.
 
 This UE4SS mod binds key R to remove early access wall and C to toggle noclip mode.
 
-Add mod folder `ue4ss/Mods/Supraworld/Scirpts/`, enable mod in configs.
+Add mod folder `ue4ss/Mods/Supraworld/Scirpts/`, enable `Supraworld` mod in configs.
 
 * `main.lua`:
 
