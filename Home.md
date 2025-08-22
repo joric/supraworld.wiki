@@ -3,9 +3,9 @@ Welcome to the supraworld wiki!
 * Live map: https://joric.github.io/supraworld/
 * Maps wiki: https://github.com/joric/maps/wiki/
 
-Use `-dx11` game option to disable the "nextgen" renderer.
-Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip. Read the [[Modding]] article for modding with UE4SS.
+Read the [[Modding]] article for modding with UE4SS.
 
+* Use `-dx11` game option to disable the "nextgen" renderer. Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip. 
 * You can upload game savefile to track all secrets. Use map menu in the top left corner.
 * The savefile has human-readable TotalProgress_Stats nodes so maybe it's possible to find the missing 1% progress there.
 * UE4SS for UE5.6 has been released, we can write Lua mods now: https://github.com/UE4SS-RE/RE-UE4SS/releases/
