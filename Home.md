@@ -8,7 +8,7 @@ Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
 
 * You can upload game savefile to track all secrets. Use map menu in the top left corner.
 * The savefile has human-readable TotalProgress_Stats nodes so maybe it's possible to find the missing 1% progress there.
-* UE4SS for UE5.6 has been released. We can write Lua mods now: https://github.com/UE4SS-RE/RE-UE4SS/releases/
+* UE4SS for UE5.6 has been released (see [[Modding]]): https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
 ## Video
 
