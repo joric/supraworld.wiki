@@ -6,7 +6,9 @@ Welcome to the supraworld wiki!
 Use `-dx11` game option to disable the "nextgen" renderer.
 Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
 
-You can upload game save file to track all secrets. Use map menu in the top left corner.
+You can upload game savefile to track all secrets. Use map menu in the top left corner.
+
+The savefile has human-readable TotalProgress_Stats nodes so maybe it's possible to find the missing 1% progress there.
 
 ## Video
 
