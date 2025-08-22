@@ -30,5 +30,6 @@ The savefile has human-readable TotalProgress_Stats nodes so maybe it's possible
 
 ## References
 
+* Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * Supraworld secrets board: https://miro.com/app/board/uXjVIr8BgsA=/
 * 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
