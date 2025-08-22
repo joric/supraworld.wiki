@@ -6,6 +6,8 @@ Welcome to the supraworld wiki!
 Use `-dx11` game option to disable the "nextgen" renderer.
 Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip.
 
+You can upload game save file to track all secrets. Use map menu in the top left corner.
+
 ## Video
 
 [![video Joric's Supraworld Interactive Map](https://img.youtube.com/vi/KjD_c3eYLfo/hqdefault.jpg)](https://youtu.be/KjD_c3eYLfo)
