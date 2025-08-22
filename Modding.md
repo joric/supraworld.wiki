@@ -1,6 +1,6 @@
 Download UE4SS here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
-Put it next to the `Supraworld-Win64-Shipping.exe`. Add mod (I use `ue4ss/Mods/Supraworld/Scirpts/main.lua`), enable it in configs.
+Put it next to the `Supraworld-Win64-Shipping.exe`. Add mod `ue4ss/Mods/Supraworld/Scirpts/main.lua`, enable it in configs.
 
 I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip), it has a separate console, you just press `Restart All Mods` after editing the file.
 
