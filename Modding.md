@@ -6,8 +6,16 @@ Put it next to the `Supraworld-Win64-Shipping.exe`.
 
 This UE4SS script binds key R to remove early access wall and C to toggle propelling and noclip mode.
 
-Add mod `ue4ss/Mods/Supraworld/Scirpts/main.lua`, enable it in configs.
+Add mod folder `ue4ss/Mods/Supraworld/Scirpts/`, enable mod in configs.
 
+* `main.lua`:
+
+```lua
+require("VolumeRemover")
+require("NoClipFlyMod")
+```
+
+* `VolumeRemover.lua`:
 ```lua
 -- The class name of the blocking volumes you want to remove.
 local volumeClassName = "SupraEABlockingVolume_C"
@@ -38,75 +46,97 @@ end
 
 RegisterKeyBind(Key.R, removeBlockingVolumes)
 
+print("[VolumeRemover] Press R to remove blocking volumes")
+```
 
--- The strength of the forward "kick". Adjust as needed.
-local kickStrength = 5000.0
+* `NoClipFlyMod.lua`:
 
--- A state variable to track if we are currently phasing (collision off).
-local isPhasing = false
+```lua
+local noclip = false
+local flySpeed = 2000
 
 -- Find the player character
 local function getPlayer()
     return FindFirstOf("Character")
 end
 
--- This function will handle both starting and stopping the phase
-local function togglePhase()
+-- Get player controller
+local function getPlayerController()
+    return FindFirstOf("PlayerController")
+end
+
+local function moveUp()
+    if not noclip then return end
     local p = getPlayer()
     if not p then return end
+    if not p.CharacterMovement then return end
+    p.CharacterMovement:AddImpulse({X = 0, Y = 0, Z = flySpeed}, true)
+end
 
-    if isPhasing == false then
-        -- First press: Start phasing
-        local movementComponent = p.CharacterMovement
-        if not movementComponent then return end
+-- Enable noclip: collisions off, flying mode
+local function enableNoclip()
+    local p = getPlayer()
+    if not p then return end
+    
+    p:SetActorEnableCollision(false)
+    
+    if p.CharacterMovement then
+        p.CharacterMovement:SetMovementMode(5, 0) -- MOVE_Flying
+        p.CharacterMovement.bCheatFlying = true
 
-        local pc = p.Controller
-        if not pc then return end
-
-        local controlRotation = pc:GetControlRotation()
-
-        -- Calculate the forward vector
-        local yawRad = math.rad(controlRotation.Yaw)
-        local pitchRad = math.rad(controlRotation.Pitch)
-        local forwardVector = {
-            X = math.cos(yawRad) * math.cos(pitchRad),
-            Y = math.sin(yawRad) * math.cos(pitchRad),
-            Z = math.sin(pitchRad)
-        }
-
-        -- Calculate the final impulse
-        local impulse = {
-            X = forwardVector.X * kickStrength,
-            Y = forwardVector.Y * kickStrength,
-            Z = forwardVector.Z * kickStrength
-        }
-
-        -- 1. Disable collision
-        p:SetActorEnableCollision(false)
-
-        -- 2. Apply the impulse
-        movementComponent:AddImpulse(impulse, true)
-
-        -- 3. Update our state to remember that we are now phasing
-        isPhasing = true
-        print("[PhaseMod] Phasing started. Press C again to stop.")
-
-    else
-        -- Second press: Stop phasing
+        p.CharacterMovement.MaxFlySpeed = flySpeed
+        p.CharacterMovement.BrakingDecelerationFlying = flySpeed * 2
+        p.CharacterMovement.MaxAcceleration = flySpeed * 4
+        p.CharacterMovement.GravityScale = 0.0
         
-        -- 1. Re-enable collision
-        p:SetActorEnableCollision(true)
+        -- These flags help with 3D movement
+        -- p.CharacterMovement.bOrientRotationToMovement = false
+        -- p.CharacterMovement.bUseControllerDesiredRotation = true
+    end
+    
+    noclip = true
+    print("[NoclipFlyMod] Noclip ON - Use WASD + Space/Shift for 3D camera movement")
+end
 
-        -- 2. Update our state to remember that we are no longer phasing
-        isPhasing = false
-        print("[PhaseMod] Phasing stopped.")
+-- Disable noclip: collisions on, walking mode
+local function disableNoclip()
+    local p = getPlayer()
+    if not p then return end
+    
+    p:SetActorEnableCollision(true)
+    
+    if p.CharacterMovement then
+        p.CharacterMovement:SetMovementMode(1, 0) -- MOVE_Walking
+        p.CharacterMovement.bCheatFlying = false
+        p.CharacterMovement.GravityScale = 1.0
+
+        -- p.CharacterMovement.bOrientRotationToMovement = true
+        -- p.CharacterMovement.bUseControllerDesiredRotation = false
+
+
+    end
+    
+    noclip = false
+    print("[NoclipFlyMod] Noclip OFF")
+end
+
+-- Toggle noclip
+local function toggleNoclip()
+    if noclip then
+        disableNoclip()
+    else
+        enableNoclip()
     end
 end
 
--- Bind the toggle function to the C key
-RegisterKeyBind(Key.C, togglePhase)
+-- Bind keys - override default WASD with custom camera-relative movement
+RegisterKeyBind(Key.C, toggleNoclip)
+RegisterKeyBind(Key.SPACE, moveUp)
 
-print("[PhaseMod] Press C to phase forward, press C again to re-enable collision.")
+print("[NoclipFlyMod] Press C to toggle noclip")
+print("[NoclipFlyMod] WASD moves relative to camera direction")
+print("[NoclipFlyMod] Space = up (while flying)")
+
 ```
 
 <details>
