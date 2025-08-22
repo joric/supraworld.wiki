@@ -3,7 +3,7 @@ Welcome to the supraworld wiki!
 * Live map: https://joric.github.io/supraworld/
 * Maps wiki: https://github.com/joric/maps/wiki/
 
-Read the [[Modding]] article for modding with UE4SS.
+Read the [[Modding]] article about Supraworld modding with UE4SS.
 
 * Use `-dx11` game option to disable the "nextgen" renderer. Use [UUU](https://opm.fransbouma.com/uuuv5.htm) for noclip. 
 * You can upload game savefile to track all secrets. Use map menu in the top left corner.
