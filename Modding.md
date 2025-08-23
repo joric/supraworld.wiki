@@ -3,7 +3,7 @@ Download UE4SS here: https://github.com/UE4SS-RE/RE-UE4SS/releases/. I use [zDEV
 
 Sadly, `ghost`, `fly` and other built-in UE cheats don't work. So this UE4SS mod binds key R to remove early access wall and C to toggle noclip mode.
 
-Put ue4ss next to the `Supraworld-Win64-Shipping.exe`. Add mod folder `ue4ss/Mods/Supraworld/Scirpts/`, enable `Supraworld` mod in configs, add those files:
+Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Add mod folder `ue4ss/Mods/Supraworld/Scirpts/`, enable `Supraworld` mod in configs, add those files:
 
 * `main.lua`:
 
