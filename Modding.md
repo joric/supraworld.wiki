@@ -12,7 +12,7 @@ Up/Down bind on Space/X, it's still quirky, only works in bursts while flying, b
 
 <details>
 
-<summary>This is how sandbox looks without blocking volumes (it's playable but there's not much to do there)</summary>
+<summary>This is how sandbox looks without blocking volumes (it's playable but there's not much to do there though)</summary>
 
 ![supraworld_sandbox](https://github.com/user-attachments/assets/45ffd39a-919c-4726-950d-ea77c552a513)
 
