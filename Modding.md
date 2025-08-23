@@ -65,7 +65,6 @@ local function getPlayerController()
 end
 
 local function moveUp()
-    print("[NoclipFlyMod] UP")
     if not noclip then return end
     local p = getPlayer()
     if not p then return end
@@ -74,7 +73,6 @@ local function moveUp()
 end
 
 local function moveDown()
-    print("[NoclipFlyMod] DOWN")
     if not noclip then return end
     local p = getPlayer()
     if not p then return end
