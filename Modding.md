@@ -2,7 +2,7 @@ Download UE4SS here: https://github.com/UE4SS-RE/RE-UE4SS/releases/. I use [zDEV
 
 Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `toggledebugcamera`, but it doesn't turn off ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 
-This UE4SS mod binds key R to remove early access wall and C to toggle noclip mode (use SPACE and X to move up/down during flight).
+This UE4SS mod binds key R to remove early access wall and C to toggle noclip mode (use SPACE and X to move up/down).
 
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy the `Supraworld` folder to `ue4ss/Mods`:
 
