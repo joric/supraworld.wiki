@@ -98,7 +98,7 @@ local function enableNoclip()
         p.CharacterMovement.bUseControllerDesiredRotation = true
     end
     noclip = true
-    print("[NoclipFlyMod] Noclip ON - Use WASD + Space/Shift for 3D camera movement")
+    print("[NoclipFlyMod] Noclip ON - Use WASD + Space/X for 3D camera movement")
 end
 
 -- Disable noclip: collisions on, walking mode
