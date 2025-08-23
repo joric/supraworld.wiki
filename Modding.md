@@ -1,6 +1,6 @@
 Download UE4SS here: https://github.com/UE4SS-RE/RE-UE4SS/releases/. I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip), it has a separate console, you just press `Restart All Mods` after editing the files.
 
-Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `toggledebugcamera` but I don't know how to turn it off.
+Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `toggledebugcamera`, but it doesn't turn off.
 
 This UE4SS mod binds key R to remove early access wall and C to toggle noclip mode.
 
