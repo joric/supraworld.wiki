@@ -4,9 +4,9 @@ Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `togg
 
 This UE4SS mod binds key R to remove early access wall and C to toggle noclip mode (SPACE and X to move up/down).
 
-Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy the `Supraworld` folder to `ue4ss/Mods`:
-
 * https://github.com/joric/supraworld/tree/main/scripts/ue4ss/Mods/Supraworld
+
+Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy the `Supraworld` folder to `ue4ss/Mods`.
 
 Up/Down bind on Space/X, it's still quirky, only works in bursts while flying, but you can explore OOB.
 
