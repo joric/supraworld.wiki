@@ -136,6 +136,8 @@ print("[NoclipFlyMod] Space = up, X = down")
 
 <summary>This is how sandbox looks without blocking volumes (it's playable but there's not much to do there)</summary>
 
+Up/Down movement is bind on SPACE/X, but it's still quirky, only works during horizontal movement, but you can explore OOB.
+
 ![supraworld_sandbox](https://github.com/user-attachments/assets/45ffd39a-919c-4726-950d-ea77c552a513)
 
 </details>
