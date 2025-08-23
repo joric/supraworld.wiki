@@ -1,4 +1,8 @@
-Download UE4SS here: [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip), it has a separate console, you just press `Restart All Mods` after editing the files.
+Download UE4SS here (see experimental releases): https://github.com/UE4SS-RE/RE-UE4SS/releases/
+
+I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip), it has a separate console, you just press `Restart All Mods` after editing the files.
+
+ [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip), it has a separate console, you just press `Restart All Mods` after editing the files.
 
 Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `toggledebugcamera`, but it doesn't turn off ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 
