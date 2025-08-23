@@ -21,14 +21,9 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 * The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
 * The High achievement (fan launching to the ceiling lamp) was broken (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190))
 
-## Save
-
-* UE4/UE5 reader can't decode the data, related issue: https://github.com/trumank/uesave-rs/issues/80
-* It uses DynamicSave system akin to [Explority Global Save System](https://www.fab.com/listings/0c265f12-70a6-441d-8f7c-fb8ff2cb39e4) and [Hyper Global Save System v3](https://www.fab.com/listings/08e40e79-11e8-4a40-9fc1-93bc8f6a9d3e).
-* FModel may have some code to parse it: [CUE4Parse/GameTypes/OtherGames/Objects/Vindictus.cs](https://github.com/FabianFG/CUE4Parse/blob/3f3a5a93a87282e04b36edd374fc46686e376de5/CUE4Parse/GameTypes/OtherGames/Objects/Vindictus.cs#L9)
-
 ## References
 
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * Supraworld secrets board: https://miro.com/app/board/uXjVIr8BgsA=/
 * 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
+* UE4/UE5 save parsing issue: https://github.com/trumank/uesave-rs/issues/80
