@@ -5,7 +5,7 @@ Welcome to the supraworld wiki!
 
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua mods now, read the [[Modding]] article for details.
 
-* You can upload game savefile to track all secrets. Use map menu in the top left corner.
+* You can upload game savefile to map to track all secrets. Use map menu in the top left corner.
 * The savefile has human-readable TotalProgress_Stats nodes so maybe it's possible to find the missing 1% progress there.
 * Use `-dx11` game option to disable the "nextgen" renderer.
 
