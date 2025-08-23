@@ -132,7 +132,7 @@ print("[NoclipFlyMod] WASD moves relative to camera direction")
 print("[NoclipFlyMod] Space = up, X = down")
 ```
 
-Up/Down movement is bind on SPACE/X, but it's still quirky, only works during horizontal movement, but you can explore OOB.
+Up/Down bind on SPACE/X, but it's still quirky, only works during horizontal movement, but you can explore OOB.
 
 <details>
 
