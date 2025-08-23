@@ -27,3 +27,4 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 * Supraworld secrets board: https://miro.com/app/board/uXjVIr8BgsA=/
 * 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
 * UE4/UE5 save parsing issue: https://github.com/trumank/uesave-rs/issues/80
+* Cheat Engine table: https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html
