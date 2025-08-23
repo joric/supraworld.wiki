@@ -134,8 +134,6 @@ RegisterKeyBind(Key.X, moveDown)
 print("[NoclipFlyMod] Press C to toggle noclip")
 print("[NoclipFlyMod] WASD moves relative to camera direction")
 print("[NoclipFlyMod] Space = up, X = down")
-
-
 ```
 
 <details>
