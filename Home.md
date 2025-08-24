@@ -1,7 +1,6 @@
 Welcome to the supraworld wiki!
 
 * Live map: https://joric.github.io/supraworld/
-* Maps wiki: https://github.com/joric/maps/wiki/
 * Source code: https://github.com/joric/supraworld/
 
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua mods now, read the [[Modding]] article for details.
@@ -24,6 +23,7 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 
 ## References
 
+* Maps wiki: https://github.com/joric/maps/wiki/
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * Supraworld secrets board: https://miro.com/app/board/uXjVIr8BgsA=/
 * 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
