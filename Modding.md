@@ -22,5 +22,5 @@ Up/Down bind on Space/X, it's still quirky, only works in bursts while flying, b
 
 ### Mods
 
-* SimpleMod by @w1zml (better controls): https://github.com/w1zlm/supraworld-mods
+* Supraland Mods by @w1zml (better controls): https://github.com/w1zlm/supraworld-mods
 
