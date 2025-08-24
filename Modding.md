@@ -12,6 +12,8 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 Up/Down bind on Space/X, it's still quirky, only works in bursts while flying, but you can explore OOB.
 
+Note that "RegisterKeyBind" isn't meant for gameplay, it's for debugging purposes. Real gameplay keybinds need a BP mod.
+
 <details>
 
 <summary>This is how sandbox looks without blocking volumes (it's playable but there's not much to do there though)</summary>
