@@ -9,9 +9,7 @@ This UE4SS mod binds key R to remove early access wall and C to toggle noclip mo
 * https://github.com/joric/supraworld/tree/main/scripts/ue4ss/Mods/Supraworld
 
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy the `Supraworld` folder to `ue4ss/Mods`.
-
 Up/Down bind on Space/X, it's still quirky, only works in bursts while flying, but you can explore OOB.
-
 Note that "RegisterKeyBind" isn't meant for gameplay, it's for debugging purposes. Real gameplay keybinds need a BP mod.
 
 <details>
