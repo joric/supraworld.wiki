@@ -19,3 +19,8 @@ Up/Down bind on Space/X, it's still quirky, only works in bursts while flying, b
 ![supraworld_sandbox](https://github.com/user-attachments/assets/45ffd39a-919c-4726-950d-ea77c552a513)
 
 </details>
+
+### Mods
+
+* SimpleMod by @w1zml: https://github.com/joric/supraworld/tree/main/scripts/mods/w1zml/SimpleMod_v1
+
