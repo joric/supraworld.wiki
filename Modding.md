@@ -4,50 +4,7 @@ I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/
 
 Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `toggledebugcamera` that doesn't turn off ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 
-This UE4SS mod binds C to toggle noclip mode (Space and Ctrl to move up/down). Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy main.lua to `ue4ss/Mods/Supraworld/Scripts` and enable `Supraworld` in mods config:
-
-```lua
-local UEHelpers = require("UEHelpers")
-local removed = false
-local function removeBlockingVolumes()
-    if removed then return end
-    for _, volume in ipairs(FindAllOf("SupraEABlockingVolume_C")) do
-        volume:K2_DestroyActor()
-    end
-    removed = true
-end
-
-local function toggleDebugCamera()
-    local char = FindFirstOf("Character")
-    if inDebugCamera then
-        inDebugCamera = false
-        local pc = FindFirstOf("DebugCameraController")
-        if not pc then return end
-        if not pc.CheatManager:IsValid() then
-            pc.CheatManager = StaticConstructObject(StaticFindObject("/Script/Engine.CheatManager"), pc)
-            print('selected camera name', pc:GetClass():GetFullName())
-        end
-        local loc = pc.PlayerCameraManager:GetCameraLocation()
-        local rot = pc.PlayerCameraManager:GetCameraRotation()
-        pc.CheatManager:DisableDebugCamera()
-        ExecuteWithDelay(100,function()
-            ExecuteInGameThread(function()
-                if loc and rot and char and char:IsValid() then
-                    char:K2_TeleportTo(loc, rot)
-                    char.CharacterMovement:SetMovementMode(1, 0)
-                end
-            end)
-        end)
-    else
-        inDebugCamera = true
-        removeBlockingVolumes()
-        UEHelpers.GetPlayerController().CheatManager:EnableDebugCamera()
-        char.CharacterMovement:SetMovementMode(0, 0)
-    end
-end
-
-RegisterKeyBind(Key.C, toggleDebugCamera)
-```
+This UE4SS mod binds C to toggle noclip mode (Space and Ctrl to move up/down). Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy [main.lua](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua) to `ue4ss/Mods/Supraworld/Scripts` and enable `Supraworld` in mods config:
 
 <details>
 
