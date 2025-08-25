@@ -21,6 +21,8 @@ Lua scripting notes:
 * Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 
+There is also [Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.com/uuuv5.htm) it supports free camera but can't teleport in this game.
+
 ## Mods
 
 * Supraland Mods by @w1zml (better controls): https://github.com/w1zlm/supraworld-mods
