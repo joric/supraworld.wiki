@@ -8,7 +8,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 <details>
 
-<summary>This is how sandbox looks without blocking volumes (it's playable but there's not much to do there though)</summary>
+<summary>This is how sandbox looks without blocking volumes (it's playable but pretty empty)</summary>
 
 ![supraworld_sandbox](https://github.com/user-attachments/assets/45ffd39a-919c-4726-950d-ea77c552a513)
 
