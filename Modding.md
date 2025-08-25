@@ -23,8 +23,6 @@ Lua scripting notes:
 
 There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.com/uuuv5.htm)) it supports free camera and noclip but can't teleport in this game.
 
-## Mods
-
 * Supraland Mods by @w1zml (better controls): https://github.com/w1zlm/supraworld-mods
 
 ## References
