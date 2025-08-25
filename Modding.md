@@ -8,8 +8,6 @@ This UE4SS mod binds key R to remove early access wall and C to toggle noclip mo
 
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy main.lua to `ue4ss/Mods/Supraworld`:
 
-* `main.lua`
-
 ```lua
 local UEHelpers = require("UEHelpers")
 local removed = false
