@@ -21,7 +21,7 @@ Lua scripting notes:
 * You can't really use `FindFirstOf("Character")`, it's also a first enemy in fight scenes
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (re-created) CheatManager to untoggle
 * Teleport `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight
-* The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` / `ExecuteWithDelay`.
+* The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 
 ## Mods
 
