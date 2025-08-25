@@ -18,3 +18,9 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 * Supraland Mods by @w1zml (better controls): https://github.com/w1zlm/supraworld-mods
 
+## References
+
+* https://github.com/UE4SS-RE/RE-UE4SS/pull/977 Added UE4SS support for UE 5.6
+* https://github.com/UE4SS-RE/RE-UE4SS/issues/514 toggledebugcamera not "untoggling"
+* https://discord.gg/TBu8mh2UHA UE4SS Discord (see [Making a BP mod](https://discord.com/channels/1148976194050605066/1148978383867351050/1408684105704542270))
+
