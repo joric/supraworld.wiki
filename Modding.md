@@ -21,7 +21,7 @@ UE4SS Lua scripting notes:
 * You can't really use `FindFirstOf("Character")`, it's also a first enemy in fight scenes
 * Debug camera `FindFirstOf("DebugCameraController")` needs CheatManager update to untoggle
 * Teleport `getDebugCameraController().CheatManager:Teleport()` works but needs line of sight
-* The `K2_TeleportTo` function is unsafe, has to be guarded with ExecuteWithDelay/ExecuteInGameThread.
+* The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` / `ExecuteWithDelay`.
 
 ## Mods
 
