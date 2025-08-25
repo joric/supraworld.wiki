@@ -19,7 +19,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 Lua scripting notes:
 
 * You can't really use `FindFirstOf("Character")`, it's also a first enemy in fight scenes
-* Debug camera `FindFirstOf("DebugCameraController")` needs valid CheatManager to untoggle
+* Debug camera `FindFirstOf("DebugCameraController")` needs valid (re-applied) CheatManager to untoggle
 * Teleport `getDebugCameraController().CheatManager:Teleport()` works but needs line of sight
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` / `ExecuteWithDelay`.
 
