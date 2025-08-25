@@ -1,3 +1,9 @@
+## Mods
+
+* Supraland Mods by @w1zml (better controls): https://github.com/w1zlm/supraworld-mods
+
+## Scripting
+
 Download UE4SS here (search for UE5.6 release): https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
 I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip), it has a separate console, you just press `Restart All Mods` after editing the files.
@@ -20,10 +26,6 @@ UE4SS Lua scripting notes:
 * Debug camera (FindFirstOf("DebugCameraController")) needs CheatManager update to untoggle
 * Teleport `getDebugCameraController().CheatManager:Teleport()` works but needs line of sight
 * The `K2_TeleportTo` function is unsafe, has to be guarded with ExecuteWithDelay/ExecuteInGameThread.
-
-## Mods
-
-* Supraland Mods by @w1zml (better controls): https://github.com/w1zlm/supraworld-mods
 
 ## References
 
