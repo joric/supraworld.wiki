@@ -1,3 +1,7 @@
+## Mods
+
+* Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
+
 ## Lua
 
 Download UE4SS UE5.6 release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
@@ -24,10 +28,6 @@ Lua scripting notes:
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 
 There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.com/uuuv5.htm)) it supports free camera but can't teleport player in this game.
-
-## Mods
-
-* Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
 
 ## References
 
