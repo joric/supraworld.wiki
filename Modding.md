@@ -16,7 +16,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 </details>
 
-UE4SS Lua scripting notes:
+Lua scripting notes:
 
 * You can't really use `FindFirstOf("Character")`, it's also a first enemy in fight scenes
 * Debug camera `FindFirstOf("DebugCameraController")` needs CheatManager update to untoggle
