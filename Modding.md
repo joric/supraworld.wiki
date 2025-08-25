@@ -1,4 +1,4 @@
-## Scripting
+## Lua
 
 Download UE4SS UE5.6 release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
