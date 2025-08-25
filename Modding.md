@@ -25,7 +25,7 @@ There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.c
 
 ## Mods
 
-* Supraworld Mods by @w1zml (noclip with better controls): https://github.com/w1zlm/supraworld-mods
+* Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
 
 ## References
 
