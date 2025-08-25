@@ -4,7 +4,7 @@ I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/
 
 Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `toggledebugcamera` that doesn't turn off ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 
-This UE4SS mod binds C to toggle noclip mode (Space and Ctrl to move up/down). Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy [main.lua](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua) to `ue4ss/Mods/Supraworld/Scripts` and enable `Supraworld` in mods config:
+This UE4SS mod binds C to toggle noclip mode (Space and Ctrl to move up/down). Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy [main.lua](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua) to `ue4ss/Mods/Supraworld/Scripts` and enable `Supraworld` in mods config.
 
 <details>
 
