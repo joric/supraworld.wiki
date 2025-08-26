@@ -38,4 +38,6 @@ There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.c
 * https://github.com/UE4SS-RE/RE-UE4SS/issues/514 toggledebugcamera not "untoggling"
 * https://discord.gg/TBu8mh2UHA ([Making a BP mod discussion](https://discord.com/channels/1148976194050605066/1148978383867351050/1408684105704542270)) UE4SS Discord
 * https://github.com/Lpsd/FastTravelAnywhere FastTravelAnywhere Mod for Stalker 2
+* https://pwmodding.wiki/docs/category/lua-modding Palworld modding wiki
+* https://modding.wiki/en/hogwartslegacy/developers/luaexamples Hogwarts Legacy modding examples
 
