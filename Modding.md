@@ -22,6 +22,7 @@ Lua scripting notes:
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
 * Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
+* You can use F3 key to see object class names in UE4SS console (it loads LineTraceMod by default).
 
 There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.com/uuuv5.htm)) it supports free camera but can't teleport player in this game.
 
