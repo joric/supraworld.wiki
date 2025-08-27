@@ -6,7 +6,9 @@ I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/
 
 Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `toggledebugcamera` but it's doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 
-Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy [main.lua](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua) to `ue4ss/Mods/Supraworld/Scripts` and enable `Supraworld` in mods config. Use right mouse button to toggle noclip, mouse wheel to change speed, left mouse button to teleport.
+Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy `main.lua` to `ue4ss/Mods/Supraworld/Scripts` and enable `Supraworld` in mods config. Use right mouse button to toggle noclip, mouse wheel to change speed, left mouse button to teleport.
+
+* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua
 
 <details>
 <summary>Lua scripting notes (click to expand)</summary>
