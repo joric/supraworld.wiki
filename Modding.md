@@ -9,14 +9,6 @@ Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `togg
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy [main.lua](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua) to `ue4ss/Mods/Supraworld/Scripts` and enable `Supraworld` in mods config. Use C to toggle noclip, mouse wheel to change speed, mouse click to teleport.
 
 <details>
-
-<summary>This is how sandbox looks without blocking volumes - it's playable, but rather empty (click to expand)</summary>
-
-![supraworld_sandbox](https://github.com/user-attachments/assets/45ffd39a-919c-4726-950d-ea77c552a513)
-
-</details>
-
-<details>
 <summary>Lua scripting notes (click to expand)</summary>
 
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
