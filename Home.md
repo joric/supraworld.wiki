@@ -7,7 +7,6 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 
 * You can upload game savefile to the Interactive Map to track all secrets. Use map menu in the top left corner.
 * The default savefile is located at `%LocalAppData%\Supraworld\Saved\SaveGames\Supraworld\1\SaveGame.json`.
-* The savefile has human-readable `TotalProgress_Stats`, it must be possible to find the missing 1% progress there.
 * Use `-dx11` game option to disable the "nextgen" renderer.
 
 ## Video
@@ -20,6 +19,7 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 * The tiles are in `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`
 * The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
 * The High achievement (fan launching to the ceiling lamp) was broken (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190))
+* The savefile has human-readable `TotalProgress_Stats`, may you can find missing 1% progress there.
 
 ## References
 
