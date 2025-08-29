@@ -20,6 +20,7 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 * The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
 * The High achievement via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are hints ([Discord](https://discord.com/channels/411867412045103104/411875773369286656/1410366746031820882 "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller"))
 * The savefile has human-readable `TotalProgress_Stats`, may you can find missing 1% progress there.
+* You can soak pain with the sponge suit but it only works with jars, not tubes.
 
 ## References
 
