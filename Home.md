@@ -1,6 +1,6 @@
 Welcome to the supraworld wiki!
 
-**New!** The markers were updated to 7708 (Aug 29 2025). Tiles were unchanged (in the game also).
+**New!** The markers were updated to version 7708 (Aug 29 2025). Tiles were unchanged (in the game also).
 
 * Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
