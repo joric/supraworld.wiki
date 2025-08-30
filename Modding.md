@@ -4,7 +4,7 @@ Download UE4SS UE5.6 release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/9
 
 I use [zDEV-UE4SS_v3.0.1-462-gd62187b.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip). New updates (UE 5.6.1) need editing `UE4SS-settings.ini` (major 5, minor 6).
 
-Sadly, `ghost`, `fly` and other built-in UE cheats don't work. You can try `toggledebugcamera` but it's doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
+Sadly, `ghost`, `fly` and other console cheats don't work. You can try `toggledebugcamera` but it's doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy `main.lua` to `Mods/Supraworld/Scripts` and enable `Supraworld` in mods config. Use middle click to toggle noclip, mouse wheel to change speed, left click to teleport.
 
