@@ -1,4 +1,6 @@
-Welcome to the supraworld wiki! The map was updated to 7708 (Aug 29 2025).
+Welcome to the supraworld wiki!
+
+The map was updated to 7708 (Aug 29 2025).
 
 * Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
