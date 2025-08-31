@@ -1,6 +1,8 @@
 Welcome to the supraworld wiki!
 
-* Live map: https://joric.github.io/supraworld/ (version 7708, Aug 29 2025)
+**New!** The map was updated to game version 7708 (Aug 29 2025).
+
+* Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
 
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua noclip mods now, read the [[Modding]] article for details.
