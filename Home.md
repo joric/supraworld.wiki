@@ -29,7 +29,8 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 * Maps wiki: https://github.com/joric/maps/wiki/
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * Supraland Discord: https://discord.com/invite/6Fjhjxhtvp
-* Supraworld 100% secrets Miro board: https://miro.com/app/board/uXjVIr8BgsA=/
+* Supraworld 100% secrets Miro board V1: https://miro.com/app/board/uXjVIr8BgsA=/
+* Supraworld 100% secrets Miro board V2: https://miro.com/app/board/uXjVJOQLGHM=/
 * Supraworld "High" research: https://miro.com/app/board/uXjVJP8T5Ik=/
 * 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
