@@ -41,4 +41,4 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 * Supraworld "High" research: https://miro.com/app/board/uXjVJP8T5Ik=/
 * 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
-* Cheat Engine: https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html
+* Cheat Engine table: https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html
