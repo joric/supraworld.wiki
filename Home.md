@@ -20,7 +20,7 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 * The savefile has human-readable `TotalProgress_Stats`, may you can find missing 1% progress there.
 * You can soak paint with the sponge suit but it only works with jars, not tubes.
 
-### Save Format
+### Save Import
 
 The `.sav` uses 3rd party plugin's struct with native serialization, see [#80](https://github.com/trumank/uesave-rs/issues/80). There's also `SaveGame.json` in the same folder.
 
