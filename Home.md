@@ -7,7 +7,7 @@ Welcome to the supraworld wiki!
 
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua noclip mods now, read the [[Modding]] article for details.
 
-* You can upload game savefile to the Interactive Map to track all secrets. Use map menu in the top left corner.
+* You can upload game savefile (it's `SaveGame.json`) to track all secrets. Use map menu in the top left corner.
 * The default savefile is located at `%LocalAppData%\Supraworld\Saved\SaveGames\Supraworld\1\SaveGame.json`.
 * Use `-dx11` game option to disable the "nextgen" renderer.
 
