@@ -22,6 +22,8 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.com/uuuv5.htm)) it supports free camera but can't teleport player in this game.
 
+Use `-dx11` command line option to disable the "nextgen" renderer.
+
 ## Mods
 
 * Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
