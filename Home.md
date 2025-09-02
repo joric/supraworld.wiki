@@ -11,8 +11,6 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 
 [![video Joric's Supraworld Interactive Map](https://img.youtube.com/vi/KjD_c3eYLfo/hqdefault.jpg)](https://youtu.be/KjD_c3eYLfo)
 
-Supraworld playlist: https://youtu.be/jJQmjFInclM?list=PLgptlPyT6-j5U_TX4z4h4b79R5ZMH3bPq
-
 ## Misc
 
 * The map is in `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`
@@ -44,3 +42,4 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 * 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
 * Cheat Engine table: https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html
+* My Supraworld playlist: https://youtu.be/jJQmjFInclM?list=PLgptlPyT6-j5U_TX4z4h4b79R5ZMH3bPq
