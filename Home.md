@@ -1,4 +1,4 @@
-Welcome to the supraworld wiki!
+Welcome to the supraworld wiki! Also see my [Maps](https://github.com/joric/maps/wiki) wiki.
 
 * Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
