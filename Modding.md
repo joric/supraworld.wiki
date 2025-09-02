@@ -1,5 +1,3 @@
-## UE4SS
-
 Download UE4SS UE5.6 release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
 I use [zDEV-UE4SS_v3.0.1-464-gc343a32.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip). New game engine (UE 5.6.1) need editing `UE4SS-settings.ini` (major 5, minor 6).
@@ -21,8 +19,6 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 </details>
 
 There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.com/uuuv5.htm)) it supports free camera but can't teleport player in this game.
-
-Use `-dx11` command line option to disable the "nextgen" renderer.
 
 ## Mods
 
