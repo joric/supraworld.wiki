@@ -5,7 +5,7 @@ Welcome to the supraworld wiki! Also see my [Maps](https://github.com/joric/maps
 
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua noclip mods now, read the [[Modding]] article for details.
 
-* Use `-dx11` command line option to disable the "nextgen" renderer.
+* Use `-dx11` command line option to disable the "nextgen" renderer. You can also assign integrated GPU to browser to avoid lags.
 
 ## Video
 
