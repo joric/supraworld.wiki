@@ -9,7 +9,7 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 
 ## Video
 
-[![video Joric's Supraworld Interactive Map](https://img.youtube.com/vi/KjD_c3eYLfo/hqdefault.jpg)](https://youtu.be/KjD_c3eYLfo)
+[![video Joric's Supraworld Interactive Map](https://img.youtube.com/vi/KjD_c3eYLfo/maxresdefault.jpg)](https://youtu.be/KjD_c3eYLfo)
 
 ### Save Import
 
