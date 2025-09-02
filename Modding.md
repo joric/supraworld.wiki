@@ -8,8 +8,6 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua
 
-There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.com/uuuv5.htm)) it supports free camera but can't teleport player in this game.
-
 ## Mods
 
 * Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
@@ -24,6 +22,7 @@ There is also UUU ([Universal Unreal Engine 5 Unlocker](https://opm.fransbouma.c
 
 ## References
 
+* https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but can't teleport).
 * https://github.com/UE4SS-RE/RE-UE4SS/pull/972 Added UE4SS support for UE 5.6 (2025-08-22)
 * https://github.com/UE4SS-RE/RE-UE4SS/issues/514 toggledebugcamera not "untoggling"
 * https://discord.gg/TBu8mh2UHA ([Making a BP mod discussion](https://discord.com/channels/1148976194050605066/1148978383867351050/1408684105704542270)) UE4SS Discord
