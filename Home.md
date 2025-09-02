@@ -22,13 +22,14 @@ The `.sav` uses 3rd party plugin's struct with native serialization, see [#80](h
 
 According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is called "Dynamic Save" by [Dream Seed](https://dreamseed.games/plugins/), possibly orginated from this: https://github.com/BenVlodgi/UE-ValueStorePlugin
 
+* The JSON savefile has human-readable `TotalProgress_Stats`, you may try finding missing 1% progress there.
+
 ## Misc
 
 * The map is in `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`
 * The tiles are in `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`
 * The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
 * The High achievement via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are hints ([Discord](https://discord.com/channels/411867412045103104/411875773369286656/1410366746031820882 "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller"))
-* The savefile has human-readable `TotalProgress_Stats`, you may try finding missing 1% progress there.
 * You can soak paint with the sponge suit but it only works with jars, not tubes.
 
 ## References
