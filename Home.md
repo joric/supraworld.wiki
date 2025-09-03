@@ -12,11 +12,11 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 ## Misc
 
 * Use `-dx11` game option to disable the "nextgen" renderer. Assign integrated GPU to browser for alt-tabbing.
-* The missing 2% in 7708 are "High" and an Act2 area marked as Act1 ([this](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061), search by "Act1"). Coins don't count.
+* The missing 2% in 7708 are "High" and an [Act2 area marked as Act1](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061) (search by "Act1" to filter). Coins don't count.
 * The map is in `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`
 * The tiles are in `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`
 * The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
-* The High achievement via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are hints ([Discord](https://discord.com/channels/411867412045103104/411875773369286656/1410366746031820882 "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller"))
+* The [High achievement](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are hints ([Discord](https://discord.com/channels/411867412045103104/411875773369286656/1410366746031820882 "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller"))
 * You can soak paint with the sponge suit but it only works with jars, not tubes.
 
 ### Save Import
