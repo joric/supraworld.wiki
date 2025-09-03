@@ -5,19 +5,12 @@ Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric
 
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua noclip mods now, read the [[Modding]] article for details.
 
+* Use `-dx11` game option to disable the "nextgen" renderer. Assign integrated GPU to browser for alt-tabbing.
+* The missing 2% in 7708 are "High" and an [Act2 area marked as Act1](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061) (search by "Act1"). Coins/Jumppads don't count.
+
 ## Video
 
 [![video Joric's Supraworld Interactive Map](https://img.youtube.com/vi/KjD_c3eYLfo/hqdefault.jpg)](https://youtu.be/KjD_c3eYLfo)
-
-## Misc
-
-* Use `-dx11` game option to disable the "nextgen" renderer. Assign integrated GPU to browser for alt-tabbing.
-* The missing 2% in 7708 are "High" and an [Act2 area marked as Act1](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061) (search by "Act1"). Coins/Jumppads don't count.
-* The map is in `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`
-* The tiles are in `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`
-* The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
-* The [High achievement](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are hints in [Miro board](https://miro.com/app/board/uXjVJP8T5Ik=/ "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller").
-* You can soak paint with the sponge suit but it only works with jars, not tubes.
 
 ### Save Import
 
@@ -31,6 +24,15 @@ The `.sav` uses 3rd party plugin's struct with native serialization, see [#80](h
 According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is called "Dynamic Save" by [Dream Seed](https://dreamseed.games/plugins/), possibly orginated from this: https://github.com/BenVlodgi/UE-ValueStorePlugin
 
 * The JSON savefile has human-readable `TotalProgress_Stats`, you may try finding missing 1% ([script](https://github.com/joric/supraworld/blob/main/scripts/progress.py)).
+
+
+## Misc
+
+* The map is in `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`
+* The tiles are in `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`
+* The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
+* The [High achievement](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are hints in [Miro board](https://miro.com/app/board/uXjVJP8T5Ik=/ "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller").
+* You can soak paint with the sponge suit but it only works with jars, not tubes.
 
 ## References
 
