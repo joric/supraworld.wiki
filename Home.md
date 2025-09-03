@@ -6,7 +6,7 @@ Welcome to the supraworld wiki! Also see my [Maps](https://github.com/joric/maps
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua noclip mods now, read the [[Modding]] article for details.
 
 * Use `-dx11` game option to disable the "nextgen" renderer. Assign integrated GPU to browser for alt-tabbing.
-* The missing 2% are High achievement and Act2 secret area marked Act1 ([this](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061)), search by "Act1" to filter areas.
+* The missing 2% in 7708 are "High" and an Act2 secret area erroneously marked Act1 ([this](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061)), search by "Act1" to filter areas.
 
 ## Video
 
