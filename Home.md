@@ -16,7 +16,7 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 * The map is in `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`
 * The tiles are in `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`
 * The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
-* The [High achievement](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are hints in [Discord](https://discord.com/channels/411867412045103104/411875773369286656/1410366746031820882 "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller")).
+* The [High achievement](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are developer hints in [Miro](https://miro.com/app/board/uXjVJP8T5Ik=/ "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller")).
 * You can soak paint with the sponge suit but it only works with jars, not tubes.
 
 ### Save Import
