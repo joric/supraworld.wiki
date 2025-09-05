@@ -23,7 +23,7 @@ The `.sav` uses 3rd party plugin's struct with native serialization, see [#80](h
 
 According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is called "Dynamic Save" by [Dream Seed](https://dreamseed.games/plugins/), possibly orginated from this: https://github.com/BenVlodgi/UE-ValueStorePlugin
 
-* The JSON savefile has human-readable `TotalProgress_Stats`, you may try finding missing 1% ([script](https://github.com/joric/supraworld/blob/main/scripts/progress.py)).
+* The JSON savefile has human-readable `TotalProgress_Stats`, you may find missing progress ([script](https://github.com/joric/supraworld/blob/main/scripts/progress.py)).
 
 
 ## Misc
