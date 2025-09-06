@@ -4,7 +4,7 @@
 
 #### LoL House
 
-Location: [Floortown](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102). Opens by pressing 4 near color buttons in sequence (green, black, white, pink).
+Location: [Floortown](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102). Opens by pressing 4 color buttons nearby in sequence (green, black, white, pink).
 
 #### High
 
