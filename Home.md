@@ -5,7 +5,7 @@ Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric
 
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua noclip mods now, read the [[Modding]] article for details.
 
-* It can link to wiki: https://supraverse.fandom.com/wiki/Hay, and use http://joric.github.io/supraworld/#Hay backlink.
+* It can link to wiki: https://supraverse.fandom.com/wiki/Hay, and use http://joric.github.io/supraworld/#Hay backlinks.
 * Use `-dx11` game option to disable the "nextgen" renderer. Assign integrated GPU to browser for alt-tabbing.
 * The missing 2% in 7708 were "High" and an [Act2 area marked as Act1](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061), the latter has been fixed in 7876.
 
