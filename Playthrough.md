@@ -1,15 +1,15 @@
-### Achievements
+## Achievements
 
 See https://steamcommunity.com/stats/1869290/achievements
 
-#### LoL House
+### LoL House
 
 Location: [Floortown](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102). Opens by pressing 4 buttons (all accessible from the porch) in sequence (green, black, white, ping). The clue is in a [Floortown secret area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E674801_1461800536) to the right of the first chocolate egg (floor level, you only need the Walk upgrade).
 
-#### Apple
+### Apple
 
 Location: [The Great Failini](https://joric.github.io/supraworld/#TaskAchievement_C_UAID_ACB480ECFC84518A02_1477450113). Paint the foil ball red (red tube behind the Floortown fashion shop) and use magnet to move it.
 
-#### High
+### High
 
 Triggered by the secret area on the [Ceiling Lamp](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101). Rarest one (the solution is currently unknown). Requires (tagged with) SpongeSuit. Dev commentary: "_you just gotta get the thing, then go to that one place, go to the other place, do the action, and then you're pretty much there!_" ([@Anna](https://discord.com/channels/411867412045103104/425087517503520768/1406403071457886288)). Has its own Miro board: https://miro.com/app/board/uXjVJP8T5Ik=/
