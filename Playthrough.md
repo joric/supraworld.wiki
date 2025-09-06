@@ -1,5 +1,3 @@
-### Locks
-
 ### Achievements
 
 See https://steamcommunity.com/stats/1869290/achievements
