@@ -4,7 +4,7 @@
 
 #### LoL House
 
-Location: [Floortown](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102). Opens by pressing 4 color buttons nearby in sequence (green, black, white, pink). The clue is in a Floortown secret area. You only need the Walk upgrade to find it.
+Location: [Floortown](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102). Opens by pressing 4 color buttons nearby in sequence (green, black, white, pink). The clue is in a Floortown secret area by the first chocolate egg (under the weighted card). You only need the Walk upgrade to find it.
 
 #### High
 
