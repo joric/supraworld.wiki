@@ -1,4 +1,11 @@
+### Locks
+
 ### Achievements
+
+#### LoL House
+
+Opens by pressing 4 near color buttons in sequence (green, black, white, pink). Location: [Floortown](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102).
+
 #### High
 
 Triggered by the secret area on the [Ceiling Lamp](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101). Rarest one (the solution is currently unknown). Requires (tagged with) SpongeSuit. Dev commentary: "_you just gotta get the thing, then go to that one place, go to the other place, do the action, and then you're pretty much there!_" ([@Anna](https://discord.com/channels/411867412045103104/425087517503520768/1406403071457886288)). Has its own Miro board: https://miro.com/app/board/uXjVJP8T5Ik=/
