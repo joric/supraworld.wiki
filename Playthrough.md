@@ -10,7 +10,7 @@ See https://steamcommunity.com/stats/1869290/achievements
 
 ### LoL House
 
-There's a new [house](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102) in Floortown (since 7876). Opens by pressing 4 buttons (all accessible from the porch) in sequence (green, black, white, red). The clue is in a Floortown [secret area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E674801_1461800536) to the right of the first chocolate egg, you only need Walk upgrade.
+There's a new lego [house](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102) in Floortown (since 7876). Opens by pressing 4 buttons (all accessible from the porch) in sequence (green, black, white, red). The clue is in a Floortown [secret area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E674801_1461800536) to the right of the chocolate egg, you only need Walk upgrade.
 
 ### Apple
 
