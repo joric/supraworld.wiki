@@ -14,7 +14,7 @@ There's a new [house](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID
 
 ### Apple
 
-Location: [The Great Failini](https://joric.github.io/supraworld/#TaskAchievement_C_UAID_ACB480ECFC84518A02_1477450113). Paint the foil ball red (red tube behind the Floortown fashion shop) and use magnet to move it.
+Near [The Great Failini](https://joric.github.io/supraworld/#TaskAchievement_C_UAID_ACB480ECFC84518A02_1477450113) in Floortown. Paint the foil ball red (red tube behind the Floortown fashion shop) and use magnet to move it.
 
 ### High
 
