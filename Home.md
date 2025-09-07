@@ -1,4 +1,4 @@
-Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric/supraland/wiki) and [Maps](https://github.com/joric/maps/wiki) wikis. Also see the [[Playthrough]] article.
+Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric/supraland/wiki) and [Maps](https://github.com/joric/maps/wiki) wikis. Also see the [[Playthrough]] article. Join Supraworld [Discord](https://discord.com/invite/6Fjhjxhtvp).
 
 * Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
@@ -42,11 +42,6 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 * Maps wiki: https://github.com/joric/maps/wiki/
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
-* Supraland Discord: https://discord.com/invite/6Fjhjxhtvp
-* Supraworld 100% secrets Miro board V1: https://miro.com/app/board/uXjVIr8BgsA=/
-* Supraworld 100% secrets Miro board V2: https://miro.com/app/board/uXjVJOQLGHM=/
-* Supraworld "High" research: https://miro.com/app/board/uXjVJP8T5Ik=/
-* 100% Achievements Guide https://steamcommunity.com/sharedfiles/filedetails/?id=3550043861
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
 * Cheat Engine table: https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html
 * My Supraworld playlist: https://youtu.be/jJQmjFInclM?list=PLgptlPyT6-j5U_TX4z4h4b79R5ZMH3bPq
