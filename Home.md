@@ -1,4 +1,4 @@
-Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric/supraland/wiki) and [Maps](https://github.com/joric/maps/wiki) wikis. Also see the [[Playthrough]] article. Join Supraworld [Discord](https://discord.com/invite/6Fjhjxhtvp).
+Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric/supraland/wiki) and [Maps](https://github.com/joric/maps/wiki) wikis. Also see the [[Playthrough]] article.
 
 * Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
@@ -40,6 +40,7 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 ## References
 
+* Supraland Discord: https://discord.com/invite/6Fjhjxhtvp
 * Maps wiki: https://github.com/joric/maps/wiki/
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
