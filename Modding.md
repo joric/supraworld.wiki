@@ -1,4 +1,4 @@
-Download UE4SS UE5.6 release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
+Download UE4SS UE5.6 experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
 I use [zDEV-UE4SS_v3.0.1-464-gc343a32.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip). New game engine (UE 5.6.1) need editing `UE4SS-settings.ini` (major 5, minor 6).
 
