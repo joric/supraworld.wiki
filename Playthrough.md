@@ -2,7 +2,7 @@
 
 ### Sim Reader
 
-The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC84D08102_1977389813) that enables SIM Reader near the Floortown is timed now (since 7708) so you either crouch on the toothpin or use magnets to hold the button.
+The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC84D08102_1977389813) that enables SIM Reader near the Floortown is timed now (since 7708) so you either crouch on the toothpin or use magnets and junk to hold the button.
 
 ## Achievements
 
