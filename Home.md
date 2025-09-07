@@ -45,5 +45,4 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 * Maps wiki: https://github.com/joric/maps/wiki/
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
 * Cheat Engine table: https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html
-* My Supraworld playlist: https://youtu.be/jJQmjFInclM?list=PLgptlPyT6-j5U_TX4z4h4b79R5ZMH3bPq
-* Jonathan Blow plays Supraworld: https://www.twitch.tv/videos/2551474942 https://www.twitch.tv/videos/2552396810 
+* Jonathan Blow plays Supraworld: https://youtu.be/xgANFB85J2Q
