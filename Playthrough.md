@@ -6,8 +6,6 @@ The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC
 
 ## Achievements
 
-See https://steamcommunity.com/stats/1869290/achievements
-
 ### LoL House
 
 There's a new lego [house](https://joric.github.io/supraworld/#CodeOrderUnlock_C_UAID_ACB480ECFC848A8B02_1120195102) in Floortown (since 7876). Opens by pressing 4 buttons (all accessible from the porch) in sequence (green, black, white, red). The clue is in a Floortown [secret area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E674801_1461800536) to the right of the chocolate egg, you only need Walk upgrade.
@@ -19,3 +17,8 @@ Near [The Great Failini](https://joric.github.io/supraworld/#TaskAchievement_C_U
 ### High
 
 Triggered by the [secret area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) on the Ceiling Lamp. Rarest one (the solution is currently unknown). Requires (tagged with) SpongeSuit. Dev commentary: "_you just gotta get the thing, then go to that one place, go to the other place, do the action, and then you're pretty much there!_" ([@Anna](https://discord.com/channels/411867412045103104/425087517503520768/1406403071457886288)). Has its own Miro board: https://miro.com/app/board/uXjVJP8T5Ik=/
+
+
+## References
+
+* https://steamcommunity.com/stats/1869290/achievements
