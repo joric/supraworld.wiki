@@ -26,7 +26,7 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 * The JSON savefile has human-readable `TotalProgress_Stats`, you may try finding missing progress ([script](https://github.com/joric/supraworld/blob/main/scripts/progress.py)).
 
-## Development
+## Updates
 
 * Extract map with FModel, `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`.
 * Extract tiles with FModel, `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`.
