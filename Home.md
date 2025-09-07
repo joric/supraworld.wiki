@@ -40,9 +40,9 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 ## References
 
+* Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * Supraland Discord: https://discord.com/invite/6Fjhjxhtvp
 * Maps wiki: https://github.com/joric/maps/wiki/
-* Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
 * Cheat Engine table: https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html
 * My Supraworld playlist: https://youtu.be/jJQmjFInclM?list=PLgptlPyT6-j5U_TX4z4h4b79R5ZMH3bPq
