@@ -21,7 +21,7 @@ Triggered by the [secret area](https://joric.github.io/supraworld/#SecretVolume_
 
 ## References
 
-* https://steamcommunity.com/stats/1869290/achievements
+* Supraworld Steam Achievements: https://steamcommunity.com/stats/1869290/achievements
 * Supraworld 100% secrets Miro board V1: https://miro.com/app/board/uXjVIr8BgsA=/
 * Supraworld 100% secrets Miro board V2: https://miro.com/app/board/uXjVJOQLGHM=/
 * Supraworld "High" research: https://miro.com/app/board/uXjVJP8T5Ik=/
