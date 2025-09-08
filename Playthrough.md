@@ -6,6 +6,10 @@ The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC
 
 ## Achievements
 
+### Sponge Suit
+
+Can be obtained at least in 3 ways: [parkour](https://youtu.be/RQ5pe2KMVys?t=1265), [popcorn jump](https://youtu.be/h_vHCBM0UYc), and (the easiest) [jumppad](https://youtu.be/jJQmjFInclM) in the nerd's roof. Required for the High achievement (it's tagged with the Sponge Suit).
+
 ### Secret Vault
 
 Press buttons in the basement (hole in the wall near the spiky garden) in the following order: dice, 9, lego, star, flower. Video: https://youtu.be/uiIa1xAh3mE (the hint is written on the code padlock door in Floortown). The vault poster shows that you can open the doors by pinning number 8 on the playing cards.
