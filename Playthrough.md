@@ -20,7 +20,7 @@ Triggered by the [secret area](https://joric.github.io/supraworld/#SecretVolume_
 
 ## Cards
 
-Cards have special meaning, i.e. throwing a toothpin in 8 hits a button, 5 card (i.e. one at the bottom of the acid shute) hide an NFC reader.
+Cards have special meaning, i.e. throwing a toothpin in 8 hits a button (poster in the end of the vault quest), 5 card (i.e. one at the bottom of the acid shute) hide an NFC reader.
 
 ## References
 
