@@ -32,12 +32,6 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 * Extract tiles with FModel, `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`.
 * Use scripts int the `scripts` directory to make tiles and gzip the map (github doesn't allow files larger than 100M).
 
-## Misc
-
-* The code lock puzzle is random (needs thought reading), there is no point in saving the initial keycode.
-* The [High achievement](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)) there are hints in [Miro board](https://miro.com/app/board/uXjVJP8T5Ik=/ "Go get the Thing,  Go to the Place, Go to the other Place,  Press the right Button on your Keyboard/Controller").
-* You can soak paint with the sponge suit but it only works with jars, not tubes.
-
 ## References
 
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
