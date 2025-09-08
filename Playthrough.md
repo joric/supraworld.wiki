@@ -2,13 +2,13 @@
 
 ### NFC Reader
 
-The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC84D08102_1977389813) that enables SIM Reader near the Floortown is timed now (since 7708) so you either crouch on the toothpin or use magnets and junk to hold the button.
+The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC84D08102_1977389813) that enables SIM Reader near the Floortown is timed now (since 7708) so you either crouch on the toothpin or use magnets and junk to hold the button. The 5 card (i.e. one at the bottom of the acid shute) hides an NFC reader.
 
 ## Achievements
 
 ### Secret Vault
 
-Press buttons in the basement (hole in the wall near the spiky garden) in the following order: dice, 9, lego, star, flower. Video: https://youtu.be/uiIa1xAh3mE (the hint is written on the code padlock door in Floortown).
+Press buttons in the basement (hole in the wall near the spiky garden) in the following order: dice, 9, lego, star, flower. Video: https://youtu.be/uiIa1xAh3mE (the hint is written on the code padlock door in Floortown). The vault poster reveals that you can throw a dart at 8 on the playing card to open a door.
 
 ### LoL House
 
@@ -21,10 +21,6 @@ Near [The Great Failini](https://joric.github.io/supraworld/#TaskAchievement_C_U
 ### High
 
 Triggered by the [secret area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) on the Ceiling Lamp. Rarest one (the solution is currently unknown). Requires (tagged with) SpongeSuit. Dev commentary: "_you just gotta get the thing, then go to that one place, go to the other place, do the action, and then you're pretty much there!_" ([@Anna](https://discord.com/channels/411867412045103104/425087517503520768/1406403071457886288)). Has its own Miro board: https://miro.com/app/board/uXjVJP8T5Ik=/
-
-## Cards
-
-Cards have special meaning, i.e. throwing a toothpin in 8 hits a button (poster in the end of the vault quest), 5 card (i.e. one at the bottom of the acid shute) hide an NFC reader.
 
 ## References
 
