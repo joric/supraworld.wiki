@@ -1,6 +1,6 @@
 ## Cards
 
-Cards have special meaning, i.e. throwing a toothpin in 8 hits a button, 5 cards (i.e. one at the bottom of the acid shute) hides an NFC reader.
+Cards have special meaning, i.e. throwing a toothpin in 8 hits a button, 5 cards (i.e. one at the bottom of the acid shute) hide an NFC reader.
 
 ## Puzzles
 
