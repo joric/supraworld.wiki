@@ -8,7 +8,7 @@ The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC
 
 ### Secret Vault
 
-Press buttons in the basement (hole in the wall near the spiky garden) in the following order: dice, 9, lego, star, flower. Video: https://youtu.be/uiIa1xAh3mE (the hint is written on the code padlock door in Floortown). The vault poster reveals that you can throw a dart at 8 on the playing cards to open a door.
+Press buttons in the basement (hole in the wall near the spiky garden) in the following order: dice, 9, lego, star, flower. Video: https://youtu.be/uiIa1xAh3mE (the hint is written on the code padlock door in Floortown). The vault poster shows that you can open the doors by throwing a dart at 8 on the playing cards.
 
 ### LoL House
 
