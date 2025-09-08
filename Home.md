@@ -7,7 +7,6 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 
 * Example link to wiki: https://supraverse.fandom.com/wiki/Hay, example backlink: http://joric.github.io/supraworld/#Hay.
 * Use `-dx11` game option to disable the "nextgen" renderer. Assign integrated GPU to browser for alt-tabbing.
-* The missing 2% in 7708 were "High" and an [Act2 area marked as Act1](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061), the latter has been fixed in 7876.
 
 ## Video
 
