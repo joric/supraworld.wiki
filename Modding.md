@@ -15,7 +15,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 ## Infinite Liquid
 
 <details>
-<summary>Cheat Engine, search for 2 bytes, 033f and 0 repeatedly. Freeze the value at 033f (means sponge suit is full, uses last liquid).</summary>
+<summary>Cheat Engine, search for 2 bytes, 033f and 0 repeatedly. Freeze the value at 033f (means sponge suit is full).</summary>
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -32,6 +32,8 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
   <UserdefinedSymbols/>
 </CheatTable>
 ```
+
+Apparently it's stored in double, as 3FF0 is high 16 bits of double 1.0.
 
 </details>
 
