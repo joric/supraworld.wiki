@@ -29,4 +29,5 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 * https://github.com/Lpsd/FastTravelAnywhere FastTravelAnywhere Mod for Stalker 2
 * https://pwmodding.wiki/docs/category/lua-modding Palworld modding wiki
 * https://modding.wiki/en/hogwartslegacy/developers/luaexamples Hogwarts Legacy modding examples
+* https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Cheat Engine Supraworld table for noclip
 
