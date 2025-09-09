@@ -15,7 +15,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 ## Infinite Suit
 
 <details>
-<summary>Cheat Engine, search for 2 bytes (033f) and 0 repeatedly. 033f means suit is full.</summary>
+<summary>Cheat Engine, search for 2 bytes (033f - means suit is full) and 0 repeatedly. Freeze the value at 033f.</summary>
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
