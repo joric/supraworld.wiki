@@ -32,10 +32,9 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
   <UserdefinedSymbols/>
 </CheatTable>
 ```
+</details>
 
 Apparently it's stored in double, as 3FF0 is high 16 bits of double 1.0.
-
-</details>
 
 ## Notes
 
