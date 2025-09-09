@@ -1,3 +1,5 @@
+The score is calculated only from secrets, presents and enemy spawners at the moment ([@Anna](https://discord.com/channels/411867412045103104/569634940329787452/1414910308824252447)).
+
 ## Puzzles
 
 ### NFC Reader
