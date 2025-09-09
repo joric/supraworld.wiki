@@ -12,6 +12,29 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 * Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
 
+## Infinite Suit
+
+<details>
+<summary>Cheat Engine, search for 2 bytes (033f) and 0 repeatedly. 033f means suit is full.</summary>
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="46">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>0</ID>
+      <Description>"Infinite Liquid"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <VariableType>2 Bytes</VariableType>
+      <Address>1DC71BDE6EE</Address>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+</CheatTable>
+```
+
+</details>
+
 ## Notes
 
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
