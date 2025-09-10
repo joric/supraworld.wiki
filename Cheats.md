@@ -49,7 +49,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 ```
 </details>
 
-The amount of liquid in the Sponge Suit is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
+Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
 
 ## References
 
