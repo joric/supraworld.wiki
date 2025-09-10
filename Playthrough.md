@@ -29,7 +29,7 @@ There's a new lego [house](https://joric.github.io/supraworld/#CodeOrderUnlock_C
 
 ### Apple
 
-Near [The Great Failini](https://joric.github.io/supraworld/#TaskAchievement_C_UAID_ACB480ECFC84518A02_1477450113) in Floortown (since 7876). Paint the foil ball red (red tube behind the Floortown fashion shop) and use magnet to move it.
+Near [The Great Failini](https://joric.github.io/supraworld/#TaskAchievement_C_UAID_ACB480ECFC84518A02_1477450113) in Floortown (since 7876). Paint the foil ball red (red tube behind the Floortown fashion shop) and use magnet to move it. Later updates also allow green and orange apple as per community request.
 
 ### High
 
