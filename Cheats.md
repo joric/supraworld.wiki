@@ -14,6 +14,14 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 * Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
 
+### Notes
+
+* Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
+* Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
+* Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
+* The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
+* Use F3 key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
+
 ## Cheat Engine
 
 * https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
@@ -42,14 +50,6 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 </details>
 
 Apparently it's stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
-
-## Notes
-
-* Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
-* Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
-* Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
-* The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
-* Use F3 key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
 
 ## References
 
