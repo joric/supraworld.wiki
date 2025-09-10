@@ -17,7 +17,7 @@ The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC
 
 ### Sponge Suit
 
-Can be obtained at least in 3 ways: [parkour](https://youtu.be/RQ5pe2KMVys?t=1265), [popcorn jump](https://youtu.be/h_vHCBM0UYc), and (the easiest) [jumppad](https://youtu.be/jJQmjFInclM) in the nerd's roof that's activated by throwing a dart at 8. Required for the High achievement.
+Can be obtained at least in 3 ways: [parkour](https://youtu.be/RQ5pe2KMVys?t=1265), [popcorn jump](https://youtu.be/h_vHCBM0UYc), and (the easiest) [jumppad](https://youtu.be/jJQmjFInclM) in the nerd's roof that's activated by throwing a dart at 8 on the playing card. Required for the High achievement.
 
 ### Secret Vault
 
