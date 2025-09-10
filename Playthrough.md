@@ -6,7 +6,7 @@
 
 ### Code lock
 
-The puzzle is random (needs thought reading egg, that you get after collecting all Hay), there is no point in saving the keycode. There's an [easter egg](https://youtu.be/uRQ6Z9dS09g) with number 9. You also get a hint for the Secret Vault (on the back side of the door).
+The puzzle is random (needs thought reading egg, that you get after collecting all Hay), there is no point in saving the keycode. There's an [easter egg](https://youtu.be/uRQ6Z9dS09g) with number 9. You also get a hint for the Secret Vault (it's on the back side of the door).
 
 ### NFC Reader
 
