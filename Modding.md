@@ -7,6 +7,7 @@ Sadly, `ghost`, `fly` and other console cheats don't work. You can try `togglede
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy `main.lua` to `Mods/Supraworld/Scripts` and enable `Supraworld` in mods config. Use middle click to toggle noclip, mouse wheel to change speed, left click to teleport.
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua
+* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua (experimental)
 
 ### Mods
 
