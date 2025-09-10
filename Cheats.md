@@ -1,3 +1,5 @@
+## UE4SS
+
 Download UE4SS UE5.6 experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
 I use [zDEV-UE4SS_v3.0.1-464-gc343a32.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip). New game engine (UE 5.6.1) need editing `UE4SS-settings.ini` (major 5, minor 6).
@@ -8,11 +10,16 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua
 
-## Mods
+### Mods
 
 * Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
 
-## Infinite Liquid
+## Cheat Engine
+
+* https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
+* https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Supraworld Cheat Engine table (flight mode)
+
+### Infinite Liquid
 
 <details>
 <summary>Cheat Engine, search for 2 bytes, 3FF0 and 0 repeatedly. Freeze the value at 3FF0 (means sponge suit is full).</summary>
@@ -53,6 +60,4 @@ Apparently it's stored in double, as 3FF0 is high 16 bits of double 1.0. Address
 * https://github.com/Lpsd/FastTravelAnywhere FastTravelAnywhere Mod for Stalker 2
 * https://pwmodding.wiki/docs/category/lua-modding Palworld modding wiki
 * https://modding.wiki/en/hogwartslegacy/developers/luaexamples Hogwarts Legacy modding examples
-* https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
-* https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Supraworld Cheat Engine table (flight mode)
 
