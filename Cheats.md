@@ -27,7 +27,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 * https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
 * https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Supraworld Cheat Engine table (flight mode)
 
-### Infinite Liquid
+### Infinite Suit
 
 <details>
 <summary>Cheat Engine, search for 2 bytes, 3FF0 and 0 repeatedly. Freeze the value at 3FF0 (means sponge suit is full).</summary>
@@ -38,7 +38,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
   <CheatEntries>
     <CheatEntry>
       <ID>0</ID>
-      <Description>"Infinite Liquid"</Description>
+      <Description>"Infinite Suit"</Description>
       <ShowAsHex>1</ShowAsHex>
       <VariableType>2 Bytes</VariableType>
       <Address>1DC71BDE6EE</Address>
@@ -49,7 +49,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 ```
 </details>
 
-Apparently it's stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
+Apparently the amount of liquid in the Sponge Suit is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
 
 ## References
 
