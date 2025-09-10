@@ -1,7 +1,6 @@
 * The score is calculated from _secrets, presents and enemy spawners at the moment_. Coins don't matter. ([@Anna](https://discord.com/channels/411867412045103104/569634940329787452/1414910308824252447))
 * The missing 2% in 7708 were "High" and an [Act 2 area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061) (Spark ability) marked as Act 1, the latter has been fixed in 7876.
 * The [High achievement](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)). The hints for High are deep in Act 2.
-* You can soak paint with the sponge suit but it only works with bottles, not tubes.
 
 ## Puzzles
 
@@ -17,7 +16,7 @@ The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC
 
 ### Sponge Suit
 
-Can be obtained at least in 3 ways: [parkour](https://youtu.be/RQ5pe2KMVys?t=1265), [popcorn jump](https://youtu.be/h_vHCBM0UYc), and (the easiest) [jumppad](https://youtu.be/jJQmjFInclM) in the nerd's roof that's activated by throwing a dart at 8 on the playing card. Required for the High achievement.
+Can be obtained at least in 3 ways: [parkour](https://youtu.be/RQ5pe2KMVys?t=1265), [popcorn jump](https://youtu.be/h_vHCBM0UYc), and (the easiest) [jumppad](https://youtu.be/jJQmjFInclM) in the nerd's roof that's activated by throwing a dart at 8 on the playing card. Required for the High achievement. It only works with bottles, not tubes.
 
 ### Secret Vault
 
