@@ -1,10 +1,13 @@
 * The score is calculated from _secrets, presents and enemy spawners at the moment_. Coins don't matter. ([@Anna](https://discord.com/channels/411867412045103104/569634940329787452/1414910308824252447))
 * The missing 2% in 7708 were "High" and an [Act2 area marked as Act1](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E807602_1374729061), the latter has been fixed in 7876.
-* The code lock puzzle is random (needs thought reading), there is no point in saving the keycode.
 * The [High achievement](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) via fan/blowgun jump was unintended (fixed in [0.1.7448](https://store.steampowered.com/news/app/1869290/view/824840894153753190)).
 * You can soak paint with the sponge suit but it only works with bottles, not tubes.
 
 ## Puzzles
+
+### Code lock
+
+The code lock puzzle is random (needs thought reading egg, that you get after collecting all the Hay), there is no point in saving the keycode. There's a small gag with number 9: https://youtu.be/uRQ6Z9dS09g. After opening you also get a hint for the Secret Vault (on the back side of the door).
 
 ### NFC Reader
 
