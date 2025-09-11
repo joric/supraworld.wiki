@@ -14,9 +14,9 @@ MajorVersion = 5
 MinorVersion = 6
 ```
 
-Sadly, `ghost`, `fly` and other console cheats don't work. You can try `toggledebugcamera` but it's doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
-
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy `main.lua` to `Mods/Supraworld/Scripts` (use empty `enabled.txt` to enable mod, or just copy the whole [Supraworld](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld) directory). You need `main.lua` as the root script.
+
+Sadly, `ghost`, `fly` and other console cheats don't work. You can try `toggledebugcamera` but it's doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
 
 ### Debug Camera
 
