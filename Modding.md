@@ -60,7 +60,7 @@ local deferredActor = statics.BeginDeferredActorSpawnFromClass(world, actorClass
 statics.FinishSpawningActor(deferredActor, transform, 0)
 ```
 
-It also has to be guarded with timeout and run in a game thread. See [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts) directory for details.
+It also has to be guarded with timeout and run in a game thread. See [test script](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua) for details.
 
 ![Screenshot 2025-09-11 104918](https://github.com/user-attachments/assets/f13d3549-0a3b-457d-8f7a-5335d013ea79)
 
