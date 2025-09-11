@@ -46,7 +46,7 @@ if suit then
 end
 ```
 
-See `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit`.
+See `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit` API.
 
 ### Spawning
 
