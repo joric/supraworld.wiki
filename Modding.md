@@ -11,7 +11,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 ### Mods
 
-* Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
+* Supraworld Mods by @w1zml (noclip with better controls): https://github.com/w1zlm/supraworld-mods
 
 ### Sponge Suit
 
