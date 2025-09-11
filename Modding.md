@@ -1,5 +1,3 @@
-## Mods
-
 * Supraworld Mods by @w1zml (noclip with better controls): https://github.com/w1zlm/supraworld-mods
 
 ## UE4SS
