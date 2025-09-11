@@ -13,14 +13,6 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 * Supraworld Mods by @w1zml (noclip and better controls): https://github.com/w1zlm/supraworld-mods
 
-### Notes
-
-* Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
-* Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
-* Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
-* The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
-* Use F3 key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
-
 ### Infinite Suit
 
 <details>
@@ -55,6 +47,32 @@ end
 ```
 
 See `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit`.
+
+### Spawning
+
+Use `StaticFindObject` and deferred spawning:
+
+```lua
+local actorClass = StaticFindObject('/Supraworld/Levelobjects/Carriables/ButtonBattery.ButtonBattery_C')
+local transform = UEHelpers.GetKismetMathLibrary:MakeTransform(Location, Rotation, Scale)
+local deferredActor = UEHelpers.GetGameplayStatics.BeginDeferredActorSpawnFromClass(world, actorClass, transform, 0, nil, 0)
+UEHelpers.GetGameplayStatics.FinishSpawningActor(deferredActor, transform, 0)
+```
+
+It also has to be guarded with timeout and run in a game thread. See [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts) directory for details.
+
+<details>
+<summary>Example screenshot (click to expand)</summary>
+![Screenshot 2025-09-11 104918](https://github.com/user-attachments/assets/a189c5cf-8fa5-4a5c-b187-6fb68a08160b)
+</details>
+
+### Notes
+
+* Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
+* Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
+* Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
+* The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
+* Use F3 key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
 
 ## References
 
