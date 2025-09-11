@@ -1,6 +1,6 @@
 This article is about modding the game with UE4SS and (occasionally) Cheat Engine.
 
-* **New!** Supraworld Mods by @w1zml (noclip with better controls): https://github.com/w1zlm/supraworld-mods
+* **New!** Supraworld Mods by @w1zml (noclip with in-game controls): https://github.com/w1zlm/supraworld-mods
 
 ## UE4SS
 
