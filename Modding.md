@@ -6,7 +6,13 @@ This article is about modding the game with UE4SS and (occasionally) Cheat Engin
 
 Download UE4SS UE5.6 experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
-I use [zDEV-UE4SS_v3.0.1-464-gc343a32.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip). New game engine (UE 5.6.1) need editing `UE4SS-settings.ini` (major 5, minor 6).
+I use [zDEV-UE4SS_v3.0.1-526-g0967ff5.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-526-g0967ff5.zip). New game engine (UE 5.6.1) need editing `UE4SS-settings.ini`:
+
+```ini
+[EngineVersionOverride]
+MajorVersion = 5
+MinorVersion = 6
+```
 
 Sadly, `ghost`, `fly` and other console cheats don't work. You can try `toggledebugcamera` but it's doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 
