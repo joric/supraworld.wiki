@@ -73,7 +73,7 @@ Experimental teleport to crosshair script (uses line trace). Mouse wheel to fly,
 
 ### Fast Travel
 
-Open ingame map, point cursor to location, press Z. Work in progress, sometimes it fails (works better around 0,0,0).
+Open ingame map, point cursor to location, press Z. VERY experimental, goes crazy (works better around 0,0,0).
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/fasttravel.lua
 
