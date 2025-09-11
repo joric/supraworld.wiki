@@ -73,9 +73,11 @@ It also has to be guarded with timeout and run in a game thread. See scripts in 
 
 ### Fast Travel
 
-Open ingame map, point cursor to location, press Z. VERY experimental (works better around 0,0,0).
+Open ingame map, point cursor to location, press Z. VERY experimental, but works as a charm.
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/fasttravel.lua
+
+https://github.com/user-attachments/assets/d1a1b09d-b86f-421f-bb20-2329e764c300
 
 ### Notes
 
