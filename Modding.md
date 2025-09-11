@@ -16,7 +16,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 ### Noclip
 
-Experimental teleport to crosshair script (uses line trace). Mouse wheel to fly, left mouse button to teleport:
+Experimental teleport script (uses debug camera and line trace). Mouse wheel to fly, left mouse button to teleport:
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua
 
