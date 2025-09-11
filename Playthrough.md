@@ -32,7 +32,7 @@ Near [The Great Failini](https://joric.github.io/supraworld/#TaskAchievement_C_U
 
 ### High
 
-Triggered by the [secret area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) on the Ceiling Lamp. Rarest one (2.1% as of 11 Sep 2025 before it was leaked). Requires (tagged with) SpongeSuit. Dev commentary: "_you just gotta get the thing, then go to that one place, go to the other place, do the action, and then you're pretty much there!_" ([@Anna](https://discord.com/channels/411867412045103104/425087517503520768/1406403071457886288)). Has its own Miro board: https://miro.com/app/board/uXjVJP8T5Ik=/ 
+Triggered by the [secret area](https://joric.github.io/supraworld/#SecretVolume_C_UAID_7085C2B20F0E107202_1695829101) on the Ceiling Lamp. Rarest one (2.1% as of 11 Sep 2025 before it was leaked). Requires SpongeSuit (dialogue change). Dev commentary: "_you just gotta get the thing, then go to that one place, go to the other place, do the action, and then you're pretty much there!_" ([@Anna](https://discord.com/channels/411867412045103104/425087517503520768/1406403071457886288)). Has its own Miro board: https://miro.com/app/board/uXjVJP8T5Ik=/ 
 
 ([@DavidM](https://discord.com/channels/411867412045103104/1409985662400331898/1414938300371697754)) _What the last high finder said_:
 _Conclusion: I must say this was all what is was hyped up to be. The solution is beautiful, easily repeatable, and mind blowing. I don't yet know where in Act2 this will be learned, but I know I will try it wherever I can. This entire achievement, has been the most fun treasure hunt I have ever been part of. And I want to applaud you guys for making such a simple, yet complex puzzle. You always seem to amaze with the games you make._
