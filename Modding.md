@@ -53,10 +53,11 @@ See `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/Spo
 Use `StaticFindObject` and deferred spawning:
 
 ```lua
+local statics = UEHelpers.GetGameplayStatics;
 local actorClass = StaticFindObject('/Supraworld/Levelobjects/Carriables/ButtonBattery.ButtonBattery_C')
 local transform = UEHelpers.GetKismetMathLibrary:MakeTransform(Location, Rotation, Scale)
-local deferredActor = UEHelpers.GetGameplayStatics.BeginDeferredActorSpawnFromClass(world, actorClass, transform, 0, nil, 0)
-UEHelpers.GetGameplayStatics.FinishSpawningActor(deferredActor, transform, 0)
+local deferredActor = statics.BeginDeferredActorSpawnFromClass(world, actorClass, transform, 0, nil, 0)
+statics.FinishSpawningActor(deferredActor, transform, 0)
 ```
 
 It also has to be guarded with timeout and run in a game thread. See [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts) directory for details.
