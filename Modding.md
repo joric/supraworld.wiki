@@ -78,12 +78,7 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 
 You can also use ue4ss scripting to refill Sponge Suit, it's much more convenient:
 
-```lua
-local suit = FindFirstOf("Equippable_SpongeSuit_C")
-if suit and suit:IsValid() then
-    suit:SetCurrentFill(1.0)
-end
-```
+* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/sponge_suit.lua
 
 See API in `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit`.
 
