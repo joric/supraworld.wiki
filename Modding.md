@@ -50,7 +50,7 @@ You can also use ue4ss scripting, it's much more convenient:
 ```lua
 local suit = FindFirstOf("Equippable_SpongeSuit_C")
 if suit then
-    suit:SetCurrentFill(100.0)
+    suit:SetCurrentFill(1.0)
 end
 ```
 
