@@ -7,7 +7,6 @@ Sadly, `ghost`, `fly` and other console cheats don't work. You can try `togglede
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy `main.lua` to `Mods/Supraworld/Scripts` and enable `Supraworld` in mods config. Use middle click to toggle noclip, mouse wheel to change speed, left click to teleport.
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua
-* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua (experimental)
 
 ### Mods
 
@@ -63,6 +62,12 @@ statics.FinishSpawningActor(deferredActor, transform, 0)
 It also has to be guarded with timeout and run in a game thread. See scripts in [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts) directory for details.
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
+
+### Noclip
+
+Experimental teleport to crosshair script:
+
+* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua
 
 ### Fast Travel
 
