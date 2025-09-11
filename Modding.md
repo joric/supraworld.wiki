@@ -6,7 +6,7 @@ This article is about modding the game with UE4SS and (occasionally) Cheat Engin
 
 Download UE4SS UE5.6 experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here (zDEV version): https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
-Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy [main.lua](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua) to `Mods/Supraworld/Scripts` (use empty `enabled.txt` to enable mod, or just copy the whole [Supraworld](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld) directory). UE 5.6.1 needs editing `UE4SS-settings.ini`:
+Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy [main.lua](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua) to `Mods/Supraworld/Scripts` (use empty `enabled.txt` to enable mod, or just copy the whole [Supraworld](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld) directory). Game needs editing `UE4SS-settings.ini`:
 
 ```ini
 [EngineVersionOverride]
