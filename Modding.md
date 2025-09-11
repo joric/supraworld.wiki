@@ -77,7 +77,7 @@ Open ingame map, point cursor to location, press Z. VERY experimental, but works
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/fasttravel.lua
 
-https://github.com/user-attachments/assets/d1a1b09d-b86f-421f-bb20-2329e764c300
+https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 ### Notes
 
