@@ -14,7 +14,7 @@ MajorVersion = 5
 MinorVersion = 6
 ```
 
-This will enable console. Sadly, standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
+This enables console. Sadly, standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
 
 ### Debug Camera
 
