@@ -64,7 +64,7 @@ It also has to be guarded with timeout and run in a game thread. See [scripts](h
 
 <details>
 <summary>Example screenshot (click to expand)</summary>
-![Screenshot 2025-09-11 104918](https://github.com/user-attachments/assets/602966df-2b80-4c75-9bd0-a953d378f804)
+![Screenshot 2025-09-11 104918](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/488152602-602966df-2b80-4c75-9bd0-a953d378f804.jpg)
 </details>
 
 ### Notes
