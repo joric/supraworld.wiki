@@ -53,7 +53,7 @@ See `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/Spo
 Use `StaticFindObject` and deferred spawning:
 
 ```lua
-local statics = UEHelpers.GetGameplayStatics;
+local statics = UEHelpers.GetGameplayStatics
 local actorClass = StaticFindObject('/Supraworld/Levelobjects/Carriables/ButtonBattery.ButtonBattery_C')
 local transform = UEHelpers.GetKismetMathLibrary:MakeTransform(Location, Rotation, Scale)
 local deferredActor = statics.BeginDeferredActorSpawnFromClass(world, actorClass, transform, 0, nil, 0)
