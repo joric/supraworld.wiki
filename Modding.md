@@ -14,6 +14,12 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua
 
+### Noclip
+
+Experimental teleport to crosshair script (uses line trace). Mouse wheel to fly, left mouse button to teleport:
+
+* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua
+
 ### Sponge Suit
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
@@ -64,12 +70,6 @@ statics.FinishSpawningActor(deferredActor, transform, 0)
 It also has to be guarded with timeout and run in a game thread. See scripts in [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts) directory for details.
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
-
-### Noclip
-
-Experimental teleport to crosshair script (uses line trace). Mouse wheel to fly, left mouse button to teleport:
-
-* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua
 
 ### Fast Travel
 
