@@ -41,7 +41,7 @@ You can also use ue4ss scripting to refill Sponge Suit, it's much more convenien
 
 ```lua
 local suit = FindFirstOf("Equippable_SpongeSuit_C")
-if suit then
+if suit and suit:IsValid() then
     suit:SetCurrentFill(1.0)
 end
 ```
