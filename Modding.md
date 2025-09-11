@@ -48,11 +48,9 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 You can also use ue4ss scripting, it's much more convenient:
 
 ```lua
-local function fillSuit()
-    local suit = FindFirstOf("Equippable_SpongeSuit_C")
-    if suit then
-        suit:SetCurrentFill(100.0)
-    end
+local suit = FindFirstOf("Equippable_SpongeSuit_C")
+if suit then
+    suit:SetCurrentFill(100.0)
 end
 ```
 
