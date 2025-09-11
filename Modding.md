@@ -62,7 +62,7 @@ statics.FinishSpawningActor(deferredActor, transform, 0)
 
 It also has to be guarded with timeout and run in a game thread. See scripts in [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts) directory for details.
 
-![Screenshot 2025-09-11 104918](https://github.com/user-attachments/assets/f13d3549-0a3b-457d-8f7a-5335d013ea79)
+![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
 ### Notes
 
