@@ -64,6 +64,12 @@ It also has to be guarded with timeout and run in a game thread. See scripts in 
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
+### Fast Travel
+
+Open ingame map, point cursor to location, press Z. Doesn't always work (works better around 0,0,0).
+
+* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/fasttravel.lua
+
 ### Notes
 
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
