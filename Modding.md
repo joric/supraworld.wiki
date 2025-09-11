@@ -24,7 +24,7 @@ Use middle click to toggle noclip, mouse wheel to change speed, left click to te
 
 ### Noclip
 
-Experimental teleport script (uses debug camera and line trace). Mouse wheel to fly, left mouse button to teleport:
+Experimental teleport script (uses debug camera and line trace). Middle click to fly, left click to teleport:
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua
 
