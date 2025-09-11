@@ -15,6 +15,8 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 ### Sponge Suit
 
+Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
+
 <details>
 <summary>Cheat Engine, search for 2 bytes, 3FF0 and 0 repeatedly. Freeze the value at 3FF0 (means sponge suit is full).</summary>
 
@@ -35,9 +37,7 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 ```
 </details>
 
-Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
-
-You can also use ue4ss scripting, it's much more convenient:
+You can also use ue4ss scripting to refill Sponge Suit, it's much more convenient:
 
 ```lua
 local suit = FindFirstOf("Equippable_SpongeSuit_C")
