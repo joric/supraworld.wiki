@@ -67,7 +67,7 @@ It also has to be guarded with timeout and run in a game thread. See scripts in 
 
 ### Noclip
 
-Experimental teleport to crosshair script (uses line trace):
+Experimental teleport to crosshair script (uses line trace). Mouse wheel to fly, left mouse button to teleport:
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua
 
