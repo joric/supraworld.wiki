@@ -1,3 +1,9 @@
+## Mods
+
+* Supraworld Mods by @w1zml (noclip with better controls): https://github.com/w1zlm/supraworld-mods
+
+## UE4SS
+
 Download UE4SS UE5.6 experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
 I use [zDEV-UE4SS_v3.0.1-464-gc343a32.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/zDEV-UE4SS_v3.0.1-464-gc343a32.zip). New game engine (UE 5.6.1) need editing `UE4SS-settings.ini` (major 5, minor 6).
@@ -78,10 +84,6 @@ Open ingame map, point cursor to location, press Z. Work in progress, sometimes 
 * Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Use F3 key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
-
-## Mods
-
-* Supraworld Mods by @w1zml (noclip with better controls): https://github.com/w1zlm/supraworld-mods
 
 ## References
 
