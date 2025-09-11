@@ -8,10 +8,6 @@ Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Cop
 
 * https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua
 
-### Mods
-
-* Supraworld Mods by @w1zml (noclip with better controls): https://github.com/w1zlm/supraworld-mods
-
 ### Sponge Suit
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
@@ -82,6 +78,10 @@ Open ingame map, point cursor to location, press Z. Work in progress, sometimes 
 * Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Use F3 key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
+
+## Mods
+
+* Supraworld Mods by @w1zml (noclip with better controls): https://github.com/w1zlm/supraworld-mods
 
 ## References
 
