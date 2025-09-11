@@ -2,6 +2,8 @@ This article is about modding the game with UE4SS and (occasionally) Cheat Engin
 
 * **New!** Supraworld Mods by @w1zml (noclip with in-game controls): https://github.com/w1zlm/supraworld-mods
 
+Sadly, `ghost`, `fly` and other console cheats don't work. You can try `toggledebugcamera` but it's doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
+
 ## UE4SS
 
 Download UE4SS UE5.6 experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here: https://github.com/UE4SS-RE/RE-UE4SS/releases/
@@ -15,8 +17,6 @@ MinorVersion = 6
 ```
 
 Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy `main.lua` to `Mods/Supraworld/Scripts` (use empty `enabled.txt` to enable mod, or just copy the whole [Supraworld](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld) directory). You need `main.lua` as the root script.
-
-Sadly, `ghost`, `fly` and other console cheats don't work. You can try `toggledebugcamera` but it's doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
 
 ### Debug Camera
 
