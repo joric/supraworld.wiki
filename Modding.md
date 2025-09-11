@@ -1,4 +1,4 @@
-This article is about altering the game with UE4SS and Cheat Engine.
+This article is about altering the game with UE4SS and (possibly) Cheat Engine.
 
 * **New!** Supraworld Mods by @w1zml (noclip with in-game controls): https://github.com/w1zlm/supraworld-mods
 
