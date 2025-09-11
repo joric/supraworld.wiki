@@ -27,8 +27,8 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 ## Development
 
-* Extract map with FModel, `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`.
-* Extract tiles with FModel, `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`.
+* Extract json with FModel, `Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content\Maps\Supraworld.umap`.
+* Extract png (hdr) with FModel, `Supraworld\Plugins\Supra\PlayerMap\Content\Textures\T_SupraworldMapV2Q*.uasset`.
 * Use scripts int the `scripts` directory to make tiles and gzip the map (github doesn't allow files larger than 100M).
 
 ## References
