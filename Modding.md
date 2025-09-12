@@ -38,7 +38,7 @@ local deferredActor = statics.BeginDeferredActorSpawnFromClass(world, actorClass
 statics.FinishSpawningActor(deferredActor, transform, 0)
 ```
 
-It also has to be guarded with timeout and run in a game thread.
+It also has to be guarded with timeout and run in a game thread. The default hotkey is "T".
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
