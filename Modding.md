@@ -18,7 +18,7 @@ UE4SS enables console, but the usual cheats don't work and `toggledebugcamera` d
 
 ### Debug Camera
 
-Experimental teleport script (uses debug camera and line trace). Middle click to fly, left click to teleport:
+Experimental teleport script (uses debug camera and line trace). Middle click to fly, left click to teleport.
 
 ### Fast Travel
 
