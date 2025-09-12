@@ -21,9 +21,9 @@ UE4SS enables console, but the usual cheats don't work and `toggledebugcamera` d
 Hotkeys are subject to change and I'm trying to keep Q and Z for quicksave/quickload so, current hotkeys are:
 
 * <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport.
-* <kbd>T</kbd> - Fast Travel
+* <kbd>F</kbd> - Fast Travel
 * <kbd>G</kbd> - Spawn Things
-* <kbd>F</kbd> - Suit Refill
+* <kbd>R</kbd> - Suit Refill
 
 #### Debug Camera
 
