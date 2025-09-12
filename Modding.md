@@ -22,7 +22,7 @@ Experimental teleport script (uses debug camera and line trace). Middle click to
 
 ### Fast Travel
 
-Open ingame map, point cursor to location, press Z. VERY experimental, but works as a charm.
+Open ingame map, point cursor to location, press T. VERY experimental, but works as a charm.
 
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
@@ -38,7 +38,7 @@ local deferredActor = statics.BeginDeferredActorSpawnFromClass(world, actorClass
 statics.FinishSpawningActor(deferredActor, transform, 0)
 ```
 
-It also has to be guarded with timeout and run in a game thread. The default hotkey is "T".
+It also has to be guarded with timeout and run in a game thread. The default hotkey is "G".
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
