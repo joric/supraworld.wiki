@@ -77,7 +77,7 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 ```
 </details>
 
-Using UE4SS scripting to refill Sponge Suit is much more convenient, you just call an API function.
+Using UE4SS scripting to refill Sponge Suit is much more convenient, you just call an API function on a hotkey.
 
 See API in `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit`.
 
