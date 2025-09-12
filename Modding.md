@@ -27,7 +27,7 @@ Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd
 
 #### Debug Camera
 
-Experimental teleport script (uses debug camera). Middle click to fly, left click to teleport. Stil crashes sometimes, despite time throttling and game thread context. If you know how to fix the crashes, post the solution to issues.
+Experimental teleport script (uses debug camera). Middle click to fly, left click to teleport. Still occasionally crashes on teleport, despite time throttling and game thread context. If you know how to fix the crashes, post the solution to issues.
 
 #### Fast Travel
 
