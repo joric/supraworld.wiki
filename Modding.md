@@ -83,7 +83,7 @@ See API in `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilit
 
 #### Unblock EA
 
-Unblocks EA walls (sets collision to false) on client restart.
+Unblocks Early Access walls (sets collision to false) on client restart.
 
 ### Notes
 
