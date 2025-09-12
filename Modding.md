@@ -52,7 +52,7 @@ It also has to be guarded with timeout and run in a game thread. See scripts in 
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
-### Sponge Suit
+### Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
 
