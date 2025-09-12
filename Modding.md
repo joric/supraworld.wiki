@@ -16,6 +16,8 @@ MinorVersion = 6
 
 UE4SS enables console, but the usual cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts).
 
+### Scripts
+
 Hotkeys are subject to change and I'm trying to keep Q and Z for quicksave/quickload so, current hotkeys are:
 
 * <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport.
@@ -23,17 +25,17 @@ Hotkeys are subject to change and I'm trying to keep Q and Z for quicksave/quick
 * <kbd>G</kbd> - Spawn Things
 * <kbd>F</kbd> - Suit Refill
 
-### Debug Camera
+#### Debug Camera
 
 Experimental teleport script (uses debug camera and line trace). Middle click to fly, left click to teleport.
 
-### Fast Travel
+#### Fast Travel
 
 Open ingame map, point cursor to location, press T. VERY experimental, but works as a charm.
 
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
-### Spawn Things
+#### Spawn Things
 
 Use `StaticFindObject` and deferred spawning:
 
@@ -49,7 +51,7 @@ It also has to be guarded with timeout and run in a game thread.
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
-### Suit Refill
+#### Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
 
@@ -77,7 +79,7 @@ Using UE4SS scripting to refill Sponge Suit is much more convenient, you just ca
 
 See API in `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit`.
 
-### Unblock EA
+#### Unblock EA
 
 Unblocks EA walls (sets collision to false) on client restart.
 
