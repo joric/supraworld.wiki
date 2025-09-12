@@ -14,7 +14,7 @@ MajorVersion = 5
 MinorVersion = 6
 ```
 
-UE4SS enables console, but the usual cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/scripts).
+UE4SS enables console, but the usual cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts).
 
 ### Debug Camera
 
