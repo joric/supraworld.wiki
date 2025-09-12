@@ -16,7 +16,7 @@ MinorVersion = 6
 
 ### Scripts
 
-UE4SS enables console, but not the cheats and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts) to fix this.
+UE4SS enables console, but there are no cheats and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts).
 
 Hotkeys are subject to change and I usually reseve <kbd>Q</kbd> and <kbd>Z</kbd> for quicksave/quickload so, current hotkeys are:
 
