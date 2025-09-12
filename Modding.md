@@ -77,6 +77,10 @@ Using UE4SS scripting to refill Sponge Suit is much more convenient, you just ca
 
 See API in `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit`.
 
+### Unblock EA
+
+Unblocks EA walls (sets collision to false) on client restart.
+
 ### Notes
 
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
