@@ -6,7 +6,7 @@ This article is about altering the game with UE4SS and (possibly) Cheat Engine.
 
 Download UE4SS UE5.6 test release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here (I use zDEV version): https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
-Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy [main.lua](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua) to `Mods/Supraworld/Scripts` (use empty `enabled.txt` to enable mod, or just copy the whole [Supraworld](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld) directory). UE 5.6+ needs editing `UE4SS-settings.ini`:
+Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy the whole [Supraworld](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld) directory) to `ue4ss/Mods`. UE 5.6+ needs editing `UE4SS-settings.ini`:
 
 ```ini
 [EngineVersionOverride]
@@ -18,25 +18,15 @@ UE4SS enables console, but the usual cheats don't work and `toggledebugcamera` d
 
 ### Debug Camera
 
-Use middle click to toggle noclip, mouse wheel to change speed, left click to teleport.
-
-* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/main.lua
-
-### Noclip
-
 Experimental teleport script (uses debug camera and line trace). Middle click to fly, left click to teleport:
-
-* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/noclip.test.lua
 
 ### Fast Travel
 
 Open ingame map, point cursor to location, press Z. VERY experimental, but works as a charm.
 
-* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/fasttravel.lua
-
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
-### Spawning
+### Spawn Things
 
 Use `StaticFindObject` and deferred spawning:
 
@@ -48,7 +38,7 @@ local deferredActor = statics.BeginDeferredActorSpawnFromClass(world, actorClass
 statics.FinishSpawningActor(deferredActor, transform, 0)
 ```
 
-It also has to be guarded with timeout and run in a game thread. See scripts in [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts) directory for details.
+It also has to be guarded with timeout and run in a game thread.
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
@@ -76,9 +66,7 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 ```
 </details>
 
-You can also use ue4ss scripting to refill Sponge Suit, it's much more convenient:
-
-* https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts/sponge_suit.lua
+But using UE4SS scripting to refill Sponge Suit is much more convenient.
 
 See API in `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit`.
 
