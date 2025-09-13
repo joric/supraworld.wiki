@@ -81,7 +81,7 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 
 Using UE4SS scripting to refill Sponge Suit is much more convenient, you just call an API function on a hotkey.
 
-See API in `Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Abilities/SpongeSuit/Equippable_SpongeSuit`.
+* You can dump lua API for all classes into the `Mods/shared/types` using "Dump Lua Bindings" (Dumpers tab).
 
 #### Unblock EA
 
@@ -94,7 +94,6 @@ Unblocks Early Access walls (sets collision to false) on client restart.
 * Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Use "F3" key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
-* You can dump lua bindings for all classes into the `Mods/shared/types` using "Dump Lua Bindings" (Dumpers tab).
 
 ### Console Commands
 
