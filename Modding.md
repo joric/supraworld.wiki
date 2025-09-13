@@ -2,7 +2,7 @@ Moved to individual wikis and projects.
 
 ## SupraTools
 
-My take on ue4ss lua scripting. Implements Fast Travel, Debug Camera, etc. Works with Supraland too.
+My take on ue4ss lua scripting. Implements Fast Travel, Debug Camera, Suit Refill etc. Works with Supraland too.
 
 * Wiki: https://github.com/joric/SupraTools/wiki
 * Source code: https://github.com/joric/SupraTools
