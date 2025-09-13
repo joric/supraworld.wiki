@@ -1,4 +1,4 @@
-This article is about altering the game with UE4SS and (possibly) Cheat Engine.
+Moved to individual wikis and projects.
 
 ## SupraTools
 
