@@ -9,7 +9,7 @@ My take on UE4SS lua scripting. Implements Fast Travel (works with Supraland gam
 
 ## Supraworld Mods
 
-By @w1zlm, BP+Lua mod for UE4SS with noclip support and advanced controls.
+By @w1zlm, BP mod for UE4SS with noclip support and advanced controls.
 
 * Source code: https://github.com/w1zlm/supraworld-mods
 
