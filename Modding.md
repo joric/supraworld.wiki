@@ -4,7 +4,9 @@ This article is about altering the game with UE4SS and (possibly) Cheat Engine.
 
 ## SupraTools
 
-Moved to https://github.com/joric/SupraTools/wiki
+Moved to https://github.com/joric/SupraTools/wiki/
+
+* Source code: https://github.com/joric/SupraTools
 
 ## References
 
