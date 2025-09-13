@@ -81,7 +81,7 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 
 Using UE4SS scripting to refill Sponge Suit is much more convenient, you just call an API function on a hotkey.
 
-* You can dump lua API for all classes into the `Mods/shared/types` using "Dump Lua Bindings" (Dumpers tab).
+* You can dump lua API for all classes into the `Mods/shared/types` using `Dump Lua Bindings` (`Dumpers` tab).
 
 #### Unblock EA
 
