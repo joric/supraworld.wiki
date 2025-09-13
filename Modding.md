@@ -95,7 +95,7 @@ Unblocks Early Access walls (sets collision to false) on client restart.
 
 ### Console Commands
 
-UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or <kbd>F10</kbd>.
+UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or <kbd>F10</kbd> (standard `ConsoleCommandsMod`).
 
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
 * Use `summon` to spawn assets at player location, e.g. `summon Bush_C`.
