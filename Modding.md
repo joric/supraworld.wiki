@@ -2,10 +2,14 @@ This article is about altering the game with UE4SS and (possibly) Cheat Engine.
 
 ## SupraTools
 
+My take on ue4ss lua scripting.
+
 * Source code: https://github.com/joric/SupraTools
 * Wiki: https://github.com/joric/SupraTools/wiki
 
 ## Supraworld Mods
+
+By @w1zlm, ue4ss BP+Lua mod with noclip support and better controls.
 
 * Source code: https://github.com/w1zlm/supraworld-mods
 * Releases: https://github.com/w1zlm/supraworld-mods/releases
