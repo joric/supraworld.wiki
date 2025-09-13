@@ -9,7 +9,7 @@ My take on ue4ss lua scripting. Implements Fast Travel, Debug Camera, Suit Refil
 
 ## Supraworld Mods
 
-By @w1zlm, ue4ss BP+Lua mod with noclip support and better controls.
+By @w1zlm, ue4ss BP+Lua mod with noclip support and BP controls.
 
 * Source code: https://github.com/w1zlm/supraworld-mods
 
