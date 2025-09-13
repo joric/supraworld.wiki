@@ -25,6 +25,8 @@ Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd
 * <kbd>G</kbd> - Spawn Things
 * <kbd>R</kbd> - Suit Refill
 
+Scripts actually work with other Supra games, namely "Supraland", "Supraland Crash" and "Suprland: Six Inches Under", but they need testing.
+
 #### Debug Camera
 
 Experimental teleport script (uses debug camera). Middle click to fly, left click to teleport, mouse wheel to alter flying speed. Still occasionally crashes on teleport, despite time throttling and thread context. If you know how to fix the crashes, post the solution to issues.
@@ -91,7 +93,7 @@ Unblocks Early Access walls (sets collision to false) on client restart.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
 * Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
-* Use F3 key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
+* Use "F3" key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
 
 ### Console Commands
 
@@ -99,6 +101,7 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
 * Use `summon` to spawn assets at player location, e.g. `summon Bush_C`.
+* Use `set` to set object properties, e.g. `set 
 
 ## References
 
