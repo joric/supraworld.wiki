@@ -95,6 +95,8 @@ Unblocks Early Access walls (sets collision to false) on client restart.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Use "F3" key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
 
+You can call functions from Debugging tools. E.g. you can open the door by looking for its name in Live View (use F3 in LineTraceMod to get the name), opening "Find Functions" and calling "Open".
+
 ### Console Commands
 
 UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or <kbd>F10</kbd> (standard `ConsoleCommandsMod`).
@@ -102,8 +104,6 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
 * Use `summon` to spawn assets at player location, e.g. `summon Bush_C`.
 * Use `set` to set object properties (could not find examples just yet).
-
-You can call functions from Debugging tools. E.g. you can open the door by looking for its name in Live View (use F3 in LineTraceMod to get the name), opening "Find Functions" and calling "Open".
 
 ## References
 
