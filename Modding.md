@@ -101,7 +101,7 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
 * Use `summon` to spawn assets at player location, e.g. `summon Bush_C`.
-* Use `set` to set object properties, e.g. `set 
+* Use `set` to set object properties.
 
 ## References
 
