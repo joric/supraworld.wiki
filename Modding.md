@@ -94,6 +94,7 @@ Unblocks Early Access walls (sets collision to false) on client restart.
 * Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Use "F3" key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
+* You can dump lua bindings for all classes into the `Mods/shared/types` using "Dump Lua Bindings" (Dumpers tab).
 
 ### Console Commands
 
