@@ -103,7 +103,7 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 * Use `summon` to spawn assets at player location, e.g. `summon Bush_C`.
 * Use `set` to set object properties (could not find examples just yet).
 
-You can call functions from Debugging tools. E.g. you can open the door by looking for its name in Live View (use F3 in LineTraceMod to get the name), opening "Find Functions" and calling "Open". E.g. `DoorRotateHingeAuto_1_C_UAID_7085C2B20F0EA6BD01_1342716297`.
+You can call functions from Debugging tools. E.g. you can open the door by looking for its name in Live View (use F3 in LineTraceMod to get the name), opening "Find Functions" and calling "Open".
 
 ## References
 
