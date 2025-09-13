@@ -12,7 +12,6 @@ My take on ue4ss lua scripting.
 By @w1zlm, ue4ss BP+Lua mod with noclip support and better controls.
 
 * Source code: https://github.com/w1zlm/supraworld-mods
-* Releases: https://github.com/w1zlm/supraworld-mods/releases
 
 ## References
 
