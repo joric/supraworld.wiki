@@ -38,3 +38,4 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 * Maps wiki: https://github.com/joric/maps/wiki/
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
 * Jonathan Blow plays Supraworld: https://youtu.be/xgANFB85J2Q
+* SupraTools wiki: https://github.com/joric/SupraTools/wiki
