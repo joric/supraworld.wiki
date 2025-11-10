@@ -38,7 +38,7 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 The map has versioning (bottom of the screen). I update notable public releases only.
 
 * You can also track updates here: https://store.steampowered.com/news/app/1869290?updates=true
-* Full history and patchnotes are available here: https://steamdb.info/app/1869290/patchnotes/
+* Full history and patchnotes are available here: https://steamdb.info/app/1869290/patchnotes/ (time in UTC)
 
 ## References
 
