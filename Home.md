@@ -35,7 +35,7 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 ## Updates
 
-I update public releases only. The map has versioning (bottom of the screen).
+I update public releases only. The map has versioning (bottom of the screen). Announces from Discord.
 
 * 7386: Friday, 2025-08-15 19:58 UTC, Supraworld Act 1 is out! (DavidM)
 * 7448: Monday, 2025-08-18 02:01 UTC, Update V0.1.7448 RELEASED (DavidM)
