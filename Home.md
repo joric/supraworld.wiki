@@ -33,6 +33,17 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 * Use scripts int the `scripts` directory to make tiles and gzip the map (github doesn't allow files larger than 100M).
 * You can also use my [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI) to extract assets (see [export_assets.cmd](https://github.com/joric/supraworld/blob/main/scripts/export_assets.cmd)).
 
+## Updates
+
+I update public releases only. The map has versioning (bottom of the screen).
+
+* 7386: Friday, 2025-08-15 19:58 UTC, Supraworld Act 1 is out! (DavidM)
+* 7448: Monday, 2025-08-18 02:01 UTC, Update V0.1.7448 RELEASED (DavidM)
+* 7462: Monday, 2025-08-18 20:56 UTC, Update V0.1.7462 (DavidM)
+* 7708: Saturday, 2025-08-30 03:32 UTC, Early Access Update 2 ! (Anna)
+* 7876: Saturday, 2025-09-06 03:44 UTC, Update 3 RELEASED - V0.1.7876 (DavidM)
+* 7925: Monday, 2025-09-08 23:35 UTC, Hotfix RELEASED - V0.1.7925 (Anna)
+
 ## References
 
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
