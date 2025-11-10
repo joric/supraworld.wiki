@@ -46,6 +46,8 @@ The map has versioning (bottom of the screen). I update notable public releases 
 
 You can also track updates here: https://store.steampowered.com/news/app/1869290?updates=true
 
+Full history and patchnotes are available here: https://steamdb.info/app/1869290/patchnotes/
+
 ## References
 
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
