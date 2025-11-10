@@ -35,18 +35,10 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 ## Versions
 
-The map has versioning (bottom of the screen). I update notable public releases only. Announces are from Discord.
+The map has versioning (bottom of the screen). I update notable public releases only.
 
-* 7386: Friday, August 15, 2025 (2025-08-15 19:58 UTC), Supraworld Act 1 is out! (DavidM)
-* 7448: Monday, August 18, 2025 (2025-08-18 02:01 UTC), Update V0.1.7448 RELEASED (DavidM)
-* 7462: Monday, August 18, 2025 (2025-08-18 20:56 UTC), Update V0.1.7462 [skipped] (DavidM)
-* 7708: Saturday, August 30, 2025 (2025-08-30 03:32 UTC), Early Access Update 2 ! (Anna)
-* 7876: Saturday, September 06, 2025 (2025-09-06 03:44 UTC), Update 3 RELEASED - V0.1.7876 (DavidM)
-* 7925: Monday, September 08, 2025 (2025-09-08 23:35 UTC), Hotfix RELEASED - V0.1.7925 (Anna)
-
-You can also track updates here: https://store.steampowered.com/news/app/1869290?updates=true
-
-Full history and patchnotes are available here: https://steamdb.info/app/1869290/patchnotes/
+* You can also track updates here: https://store.steampowered.com/news/app/1869290?updates=true
+* Full history and patchnotes are available here: https://steamdb.info/app/1869290/patchnotes/
 
 ## References
 
