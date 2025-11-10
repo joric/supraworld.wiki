@@ -10,7 +10,7 @@ The puzzle is random (needs thought reading egg, that you get after collecting a
 
 ### NFC Reader
 
-The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC84D08102_1977389813) that enables SIM Reader near the Floortown is timed now (since 7708) so you either crouch on the toothpin or use magnets/junk or a [battery](https://youtu.be/QtO-8gWUM-o) to hold the button. The 5 cards (i.e. one at the bottom of the acid shute) hide an NFC reader also.
+The [button](https://joric.github.io/supraworld/#PressurePlate_C_UAID_ACB480ECFC84D08102_1977389813) that enables SIM Reader near the Floortown is timed now (since 7708) so you either crouch on the toothpin or use magnets/junk or a [battery](https://youtu.be/QtO-8gWUM-o) to hold the button. The 5 cards (or was it 10 at bottom of the acid shute) hide an NFC reader also.
 
 ## Achievements
 
