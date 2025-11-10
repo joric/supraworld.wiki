@@ -44,6 +44,8 @@ The map has versioning (bottom of the screen). I update notable public releases 
 * 7876: Saturday, 2025-09-06 03:44 UTC, Update 3 RELEASED - V0.1.7876 (DavidM)
 * 7925: Monday, 2025-09-08 23:35 UTC, Hotfix RELEASED - V0.1.7925 (Anna)
 
+You can also track updates here: https://store.steampowered.com/news/app/1869290?updates=true
+
 ## References
 
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
