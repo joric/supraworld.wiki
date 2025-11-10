@@ -39,7 +39,7 @@ I update public releases only. The map has versioning (bottom of the screen).
 
 * 7386: Friday, 2025-08-15 19:58 UTC, Supraworld Act 1 is out! (DavidM)
 * 7448: Monday, 2025-08-18 02:01 UTC, Update V0.1.7448 RELEASED (DavidM)
-* 7462: Monday, 2025-08-18 20:56 UTC, Update V0.1.7462 (small update, skipped) (DavidM)
+* 7462: Monday, 2025-08-18 20:56 UTC, Update V0.1.7462 (skipped) (DavidM)
 * 7708: Saturday, 2025-08-30 03:32 UTC, Early Access Update 2 ! (Anna)
 * 7876: Saturday, 2025-09-06 03:44 UTC, Update 3 RELEASED - V0.1.7876 (DavidM)
 * 7925: Monday, 2025-09-08 23:35 UTC, Hotfix RELEASED - V0.1.7925 (Anna)
