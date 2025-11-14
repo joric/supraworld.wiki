@@ -1,5 +1,7 @@
 Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric/supraland/wiki) and [Maps](https://github.com/joric/maps/wiki) wikis. Also see [[Modding]] and [[Playthrough]] articles.
 
+The map was updated to 9016 (14 November 2025).
+
 * Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
 * SupraTools wiki: https://github.com/joric/SupraTools/wiki/
