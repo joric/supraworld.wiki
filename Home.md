@@ -28,7 +28,7 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 * The JSON savefile has human-readable `TotalProgress_Stats`, you may try finding missing progress ([script](https://github.com/joric/supraworld/blob/main/scripts/progress.py)).
 
-**Upd.** JSON saves were apparently removed in 9016, I don't have working code for Dynamic Save deserialization so you're limited to older versions.
+**Upd.** JSON saves were apparently removed in 9016, so you're limited to older versions (probably 7925 still has it).
 
 ## Development
 
