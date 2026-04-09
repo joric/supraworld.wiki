@@ -30,7 +30,7 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 **Upd.** JSON saves were apparently removed in 9016, so you're limited to older versions (probably 7925 still has it) until I finish the "Dynamic Save" plugin deserializer. I'd really recommend [SupraTools](https://github.com/joric/SupraTools/wiki/) minimap feature, it's really handy, better than an online map.
 
-**Upd.** GVAS seem to find out a way to serialize custom data: https://github.com/localcc/gvas/issues/134
+**Upd.** GVAS fixed a bug with serializing custom data: https://github.com/localcc/gvas/issues/134
 
 ## Development
 
