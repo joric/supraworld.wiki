@@ -49,6 +49,7 @@ The map has versioning (bottom of the screen). I update notable public releases 
 
 ## References
 
+* Supraland wiki: https://github.com/joric/supraland/wiki
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * Supraland Discord: https://discord.com/invite/6Fjhjxhtvp
 * Maps wiki: https://github.com/joric/maps/wiki/
