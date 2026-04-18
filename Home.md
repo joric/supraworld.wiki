@@ -19,6 +19,7 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 
 * You can upload game savefile (`SaveGame.json`) to track all secrets. Use map menu in the top left corner.
 * The default save path is `%LocalAppData%\Supraworld\Saved\SaveGames\Supraworld\`.
+* Since 10596 you can upload .sav file (save loader uses regexps for now).
 
 The `.sav` uses 3rd party plugin's struct with native serialization, see [#80](https://github.com/trumank/uesave-rs/issues/80). There's also `SaveGame.json` in the same folder.
 
@@ -28,7 +29,7 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 * The JSON savefile has human-readable `TotalProgress_Stats`, you may try finding missing progress ([script](https://github.com/joric/supraworld/blob/main/scripts/progress.py)).
 
-**Upd.** JSON saves were apparently removed in 9016, so you're limited to older versions (probably 7925 still has it) until I finish the "Dynamic Save" plugin deserializer. I'd really recommend [SupraTools](https://github.com/joric/SupraTools/wiki/) minimap feature, it's really handy, better than an online map. The 10596 save loader uses regexps for now.
+**Upd.** JSON saves were apparently removed in 9016, so you're limited to older versions (probably 7925 still has it) until I finish the "Dynamic Save" plugin deserializer. I'd really recommend [SupraTools](https://github.com/joric/SupraTools/wiki/) minimap feature, it's really handy, better than an online map. 
 
 **Upd.** Slightly related, GVAS can serialize UE5.4 property tags now: https://github.com/localcc/gvas/issues/134
 
