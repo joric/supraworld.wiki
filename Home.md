@@ -17,9 +17,8 @@ UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4
 
 ### Save Import
 
-* You can upload game savefile (`SaveGame.json`) to track all secrets. Use map menu in the top left corner.
+* Since 10596 you can upload .sav file to parse, save loader uses regexps for now (was .json until 9016).
 * The default save path is `%LocalAppData%\Supraworld\Saved\SaveGames\Supraworld\`.
-* Since 10596 you can upload .sav file (save loader uses regexps for now).
 
 The `.sav` uses 3rd party plugin's struct with native serialization, see [#80](https://github.com/trumank/uesave-rs/issues/80). There's also `SaveGame.json` in the same folder.
 
