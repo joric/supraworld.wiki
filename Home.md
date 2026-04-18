@@ -1,6 +1,6 @@
 Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric/supraland/wiki) and [Maps](https://github.com/joric/maps/wiki) wikis. Also see [[Modding]] and [[Playthrough]] articles.
 
-The map was updated to 10596 (8 April 2026). The markers are preparsed until clean up the new (> 1 GB) map after FModel.
+The map was updated to 10596 (8 April 2026). The markers are preparsed until I learn to read large (> 1 GB) maps.
 
 * Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
