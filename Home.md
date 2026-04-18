@@ -29,9 +29,7 @@ According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is call
 
 * The JSON savefile has human-readable `TotalProgress_Stats`, you may try finding missing progress ([script](https://github.com/joric/supraworld/blob/main/scripts/progress.py)).
 
-**Upd.** JSON saves were apparently removed in 9016, so you're limited to older versions (probably 7925 still has it) until I finish the "Dynamic Save" plugin deserializer. I'd really recommend [SupraTools](https://github.com/joric/SupraTools/wiki/) minimap feature, it's really handy, better than an online map. 
-
-**Upd.** Slightly related, GVAS can serialize UE5.4 property tags now: https://github.com/localcc/gvas/issues/134
+JSON saves were removed in 9016 (7925 still has it). I'd really recommend [SupraTools](https://github.com/joric/SupraTools/wiki/) minimap feature, it's really handy, better than an online map. The new loader just uses regexps, there is no "Dynamic Save" plugin deserializer just yet. Note that GVAS can serialize UE5.4 property tags now: https://github.com/localcc/gvas/issues/134
 
 ## Development
 
