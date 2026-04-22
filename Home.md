@@ -1,9 +1,11 @@
 Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric/supraland/wiki) and [SupraTools](https://github.com/joric/SupraTools/wiki) wikis. Also see [[Modding]] and [[Playthrough]] articles.
 
-The map was updated to 10596 (8 April 2026). If you want a secret finder, there's a minimap for all games, see [SupraTools](https://github.com/joric/SupraTools/wiki).
+The map was updated to 10596 (8 April 2026).
 
 * Live map: https://joric.github.io/supraworld/
 * Source code: https://github.com/joric/supraworld/
+
+If you want a secret finder, there's a minimap for all games, see [SupraTools](https://github.com/joric/SupraTools/wiki).
 
 UE4SS for UE5.6 has been released (see [#972](https://github.com/UE4SS-RE/RE-UE4SS/issues/972#issuecomment-3215646236)), we can write Lua noclip mods now, read the [[Modding]] article for details.
 
