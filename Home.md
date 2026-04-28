@@ -25,7 +25,7 @@ The `.sav` uses 3rd party plugin's struct with native serialization, see [#80](h
 
 * _Json is an exact copy of the savegame. We essentially save  it twice atm. Json is just easier for debug purposes. But takes longer to read/write. so we dont use it for gameplay_ ([Malte](https://discord.com/channels/411867412045103104/569634940329787452/1411368362772267199)).
 
-According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is called "Dynamic Save" by [Dream Seed](https://dreamseed.games/plugins/), possibly orginated from this: https://github.com/BenVlodgi/UE-ValueStorePlugin (similar [Dynamic Save System](https://forums.unrealengine.com/t/explority-global-save-system/2649374) costs $119.99).
+According to `Supraworld/Plugins/Supraworld.json` the custom save plugin is called "Dynamic Save" by [Dream Seed](https://dreamseed.games/plugins/), it links to GitHub here: https://github.com/BenVlodgi/UE-ValueStorePlugin (similar [Dynamic Save System](https://forums.unrealengine.com/t/explority-global-save-system/2649374) costs $119.99).
 
 * The JSON savefile has human-readable `TotalProgress_Stats`, you may try finding missing progress ([script](https://github.com/joric/supraworld/blob/main/scripts/progress.py)).
 * Example dynamic-save json from 7925, if you don't have one: [SaveGame.json](https://gist.github.com/joric/7d561fbc5a5d83532e0b9a6b229e069f)
