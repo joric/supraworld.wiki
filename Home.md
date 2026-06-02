@@ -50,10 +50,10 @@ The map has versioning (bottom of the screen). I update notable public releases 
 ## References
 
 * Supraland wiki: https://github.com/joric/supraland/wiki
+* Maps wiki: https://github.com/joric/maps/wiki/
 * Community maps: https://supragamescommunity.github.io/maps/
 * Steam: https://store.steampowered.com/app/1869290/Supraworld/
 * Supraland Discord: https://discord.com/invite/6Fjhjxhtvp
-* Maps wiki: https://github.com/joric/maps/wiki/
 * UE5.6 .sav parsing issue: https://github.com/trumank/uesave-rs/issues/80
 * Jonathan Blow plays Supraworld: https://youtu.be/xgANFB85J2Q
 * SupraTools wiki: https://github.com/joric/SupraTools/wiki
