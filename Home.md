@@ -1,5 +1,7 @@
 Welcome to the supraworld wiki! Also see my [Supraland](https://github.com/joric/supraland/wiki) and [SupraTools](https://github.com/joric/SupraTools/wiki) wikis. Also see [[Modding]] and [[Playthrough]] articles.
 
+**New!** check out CUE4Parse.CLI replacement here https://github.com/joric/CUE4Parse-Python/wiki
+
 The map was updated to 10958b (18 May 2026).
 
 * Live map: https://joric.github.io/supraworld/
